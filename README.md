@@ -13,8 +13,8 @@ plays it, or **Track Plan** and play it yourself while Nova follows your progres
 ![The Plan page](images/02-plan.png)
 
 ## Download
-Get the latest from **[Releases](https://github.com/Xmitty/melvor2-nova/releases)**: `Nova-<version>.zip` (everything) or
-`Nova-Planner-<version>.zip` (never acts on your game). Then follow [Install](#install).
+Get the latest from **[Nexus Mods](https://www.nexusmods.com/melvoridle2/mods/87)** or **[GitHub Releases](https://github.com/Xmitty/melvor2-nova/releases)**:
+`Nova-<version>.zip` (everything) or `Nova-Planner-<version>.zip` (never acts on your game). Then follow [Install](#install).
 
 ## Two editions
 
@@ -169,7 +169,8 @@ modest PC, set fight simulation to Light and planning to Quick.
 - Whatever you report: issues and ideas decide what comes next.
 
 ## Reporting a problem
-Open an issue: [github.com/Xmitty/melvor2-nova/issues](https://github.com/Xmitty/melvor2-nova/issues) (**New issue → Bug report**).
+Open an issue: [github.com/Xmitty/melvor2-nova/issues](https://github.com/Xmitty/melvor2-nova/issues) (**New issue → Bug report**),
+or use the Bugs tab on [Nexus](https://www.nexusmods.com/melvoridle2/mods/87).
 Paste the text from **Copy Report** on Nova's Home page, with what you did and what you expected. The report holds Nova's and the
 game's versions, your Nova settings, the plan being run and Nova's recent activity, and nothing from your save beyond item and skill
 names. Ideas are welcome too.
@@ -191,5 +192,5 @@ Nova is free. If it saves you time, you can [buy me a coffee](https://www.buymea
 
 ## Licence and credits
 Nova is free to use but not open source: please don't re-upload it or reuse its code without permission (see `LICENSE`).
-Fight simulation adapts techniques from Springs-Tea's [QoL mods](https://github.com/Springs-Tea/melvor-idle-2-qol-mods) (MIT).
+Fight simulation adapts code from Springs-Tea's [QoL mods](https://github.com/Springs-Tea/melvor-idle-2-qol-mods) (MIT).
 The UI font is [Inter](https://github.com/rsms/inter) (SIL Open Font License). See `THIRD-PARTY-NOTICES.md`.
