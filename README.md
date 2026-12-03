@@ -90,8 +90,8 @@ item and skill names. Ideas are welcome there too.
 Nova is free. If it saves you time, you can [buy me a coffee](https://www.buymeacoffee.com/xmitty) (also on Nova's Home page).
 
 ## Licence
-Nova is source-available: you may use it, read its code and change it for yourself, but not re-upload it or reuse its
-code elsewhere without permission. See `LICENSE`.
+Nova is free to use but not open source: please don't re-upload it or reuse its code elsewhere without permission.
+See `LICENSE`.
 
 ## Credits
 Fight simulation adapts techniques from Springs-Tea's [QoL mods](https://github.com/Springs-Tea/melvor-idle-2-qol-mods) (MIT).
