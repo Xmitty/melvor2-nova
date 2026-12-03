@@ -37,6 +37,17 @@ same `Nova` folder.
   equip. Nothing happens until you start a plan or turn a helper on, and **Pause All** stops everything.
 - Fights are tested on a **separate copy** of your character first, never on the real one.
 
+## Light on your PC
+- **CPU:** planning and fight simulations run in the background, off the game's own frame. A plan you're waiting on comes first:
+  other background work waits its turn and simulations drop to one thread until it's done. Fight simulation has **Off / Light / Full**
+  (Light: one thread; Full: one per 4 cores, at most 3), and planning has **Quick / Balanced / Thorough**, with a time limit on the
+  longest plans.
+- **Memory:** everything Nova keeps in memory has a size limit, so a long session doesn't keep adding to it.
+- **Disk:** about 30 MB in `modsNova` (Nova's copy of the game's data, rebuilt after a game update, and its fight results). Every
+  file it writes has a limit: the newest 50 plans, 10 update reports, 20 share pictures. Plans you save are yours and never deleted.
+- **Log:** events and failures only, and a repeated line at most every 10 minutes.
+- **Offline progress:** Nova does nothing while the game catches up.
+
 ## Features
 
 ### Planner: Start it, Track it, or just read it
@@ -82,6 +93,10 @@ Type part of any name. Results show your status beside each one: *you have 212*,
 
 ![Searching](images/search.gif)
 
+Straight from the game too: Ctrl+S over any game screen, then follow the links to where something comes from.
+
+![Searching from the game's Woodcutting screen: Raw Lobster, then where it comes from](images/search-in-game.gif)
+
 ### Skills, Loadouts and Masteries
 - Every skill's actions with **your real XP and items an hour**, as you are now, and what each needs and gives.
 - **Loadout**: the best item for every slot of a skill, measured on your rates: what you own, what to get, and Pick to keep your choice.
@@ -105,6 +120,9 @@ background after loading. It's being improved release by release.
 - **Shop, Quests, Pets, Guide**: every purchase and what its bonus does for you, quests planned in full, and the game's rules read
   from the game.
 - **Interactive tour**: two minutes on first launch; **?** at the top right shows any page's part of it again.
+- **Patch Notes** on Home: what changed in each version (also in [CHANGELOG.md](CHANGELOG.md)).
+
+![Home](images/01-home.png)
 
 ## Requirements
 - Melvor Idle 2 (alpha) on Windows.
@@ -137,8 +155,8 @@ runs, and the full edition acts only through the game's own actions.
 **Are mods allowed?** Yes: Melvor Idle 2 allows mods, and Nova loads through the community Mod Loader. Nova sits on top of the game: it
 reads it and interacts with it the way you would, and doesn't modify the game, its files or your save, or touch any online service.
 
-**Will it slow my game down?** Planning and fight simulations run in the background. On a modest PC, use the Combat page's lighter
-simulation setting.
+**Will it slow my game down?** Planning and fight simulations run in the background (see [Light on your PC](#light-on-your-pc)). On a
+modest PC, set fight simulation to Light and planning to Quick.
 
 **What happens while I'm offline?** Nothing: Nova does nothing during offline progress, and plans pick up where they left off.
 
@@ -155,6 +173,11 @@ Open an issue: [github.com/Xmitty/melvor2-nova/issues](https://github.com/Xmitty
 Paste the text from **Copy Report** on Nova's Home page, with what you did and what you expected. The report holds Nova's and the
 game's versions, your Nova settings, the plan being run and Nova's recent activity, and nothing from your save beyond item and skill
 names. Ideas are welcome too.
+
+## Made with AI
+Nova is made with AI assistance. Most of its code, and these pages, are written with Anthropic's Claude, an AI coding assistant,
+under the author's direction: the author decides what Nova does, tests it in the game and reviews each release. AI-written code can
+have mistakes like any other, which is one more reason this is an alpha: please report what you find.
 
 ## Disclaimer
 Nova is an **unofficial** mod. It isn't made by, endorsed by or affiliated with Games by Malcs or the makers of Melvor Idle 2.
