@@ -51,6 +51,9 @@ Want Nova to play the plan for you? Get **Nova**. Want advice only? Get **Nova P
 3. Start the game and load a character. Nova reads the game's data the first time (about a minute); later starts take seconds.
 4. Open Nova from its button at the top right of the screen.
 
+**Updating:** unzip the new version over the old one (close the game first). Your settings, pins and saved plans carry over; Home
+says once what changed, and a saved plan from an older version is planned again when you open it.
+
 **"An Application Control policy has blocked this file"**: Windows Smart App Control blocks mod DLLs that aren't signed yet. Turn it
 off under Windows Security → App & browser control → Smart App Control, or wait for a signed release.
 
