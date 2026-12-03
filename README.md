@@ -1,101 +1,172 @@
-# Nova: Planner & Compendium for Melvor Idle 2
+# Nova: Planner, Tracker & Compendium for Melvor Idle 2
+
+> ⚠️ **Alpha release: expect bugs.** Nova is new and changing fast. Things will break, estimates will sometimes be off, and settings or
+> saved plans may reset between versions. **Use it at your own risk** (see [Disclaimer](#disclaimer)), and please
+> [report what you find](#reporting-a-problem).
 
 **Pick a goal. Nova works out the rest, from your own game.**
 
-Tell Nova what you want: 500 Oak Logs, Woodcutting 50, a quest, the next Mastery rank. It plans everything it takes (the items, the
-levels, the unlocks and the gear worth getting on the way) and shows how long each step will take you. Nova can also run the plan for
-you, showing progress and time left as it goes.
+Tell Nova what you want (500 Oak Logs, Woodcutting 50, a quest, the next Mastery rank) and it plans everything it takes: the items, the
+levels, the unlocks and the gear worth getting on the way, with how long each step will take *you*. Then press **Start Plan** and Nova
+plays it, or **Track Plan** and play it yourself while Nova follows your progress.
 
-Nova is also a **Compendium**: the whole game as an in-game wiki. Every item, enemy, area, dungeon, skill action, shop purchase, pet,
-quest and rule is one search away, each showing what it means for you: what you have, what's safe for you to fight, what's open,
-and the quickest way for *you* to get something.
+![The Plan page](images/02-plan.png)
 
-Everything Nova knows comes from your running game: items, rates, drop tables, fights. It never looks anything up online, so it
-stays right when the game updates.
+## Download
+Get the latest from **[Releases](https://github.com/Xmitty/melvor2-nova/releases)**: `Nova-<version>.zip` (everything) or
+`Nova-Planner-<version>.zip` (never acts on your game). Then follow [Install](#install).
 
-**Alpha.** Expect rough edges, and please report them (see [Reporting a problem](#reporting-a-problem)).
+## Two editions
 
-## What it does
-- **Plans**: any mix of items, skill levels, quests, purchases and Mastery ranks. Nova finds the fastest route with what you have
-  now, weighs the upgrades worth getting first, and re-plans as you level.
-- **Compendium**: press **Ctrl+S** in Nova's window to search everything, from any tab.
-  - **Items:** where each comes from, ranked quickest for you first; what uses it; what it does when worn, eaten, buried or opened.
-  - **Enemies:** drops with real odds ("half the time within 28 kills") and what they give per hour at your kill speed; their
-    defences and where they're weak; your simulated fight.
-  - **Areas and dungeons:** who lives where, what opens them, your verdict on each enemy, everything that drops there and what you
-    haven't found yet.
-  - **Links everywhere**, with Back and Forward across the whole Compendium, and pins for what you keep coming back to.
-  - **No spoilers** (on Home) keeps what you haven't come across hidden.
-- **Combat**: every fight you can reach is simulated on a copy of your character (your game is never touched) to find safe fights,
-  the gear worth getting and the best loadout for an enemy.
-- **Skills, Masteries, Shop, Quests, Pets**: your real rates and odds, every Mastery Guild task and rank with the time to reach it,
-  every purchase and what its bonus does for you.
-- **Home**: your session at a glance, where your time went (the game's own statistics), and a picture of your progress to share.
-- **Runs plans and automation** (Nova only, not Nova Planner): Nova carries out the plan step by step and tops up what each step needs.
-  Optional keepers look after Farming, Ranching and your bank, and something useful runs when no plan is running.
-
-## Which edition?
-| | Nova | Nova Planner |
+| | **Nova** | **Nova Planner** |
 |---|---|---|
-| Plans, Compendium, Combat simulations, every page | ✓ | ✓ |
-| Runs your plan in the game | ✓ | — |
-| Keepers for Farming, Ranching and the bank | ✓ | — |
-| Can act on your game | Only when you press Run or turn a keeper on | **Never**: the code isn't in this download, and every release is checked for that |
+| Plans, Compendium, Skills, Masteries, Combat simulations, every page | ✓ | ✓ |
+| **Track Plan**: you play the plan, Nova follows your progress | ✓ | ✓ |
+| **Start Plan**: Nova plays the plan for you | ✓ | — |
+| **Automation**: Farming, Ranching, bank, selling, gold, Prayer Points, idle time | ✓ | — |
+| Can act in your game | Only when you start a plan or turn a helper on | **Never**: the code isn't in this download, and every release is checked for that |
 
-Want Nova to play the plan for you? Get **Nova**. Want advice only? Get **Nova Planner**. Install one or the other: both use the same
-`Nova` folder.
+Want Nova to do things for you? Get **Nova**. Want advice and tracking only? Get **Nova Planner**. Install one or the other: both use the
+same `Nova` folder.
+
+## Nova never modifies your game
+- It **reads** everything from your running game: items, rates, drop tables, requirements, your bank and levels. No wiki, no website,
+  nothing online. That's also why it keeps working when the game updates, and tells you when an update breaks something.
+- It **never writes your save file**, and it doesn't patch or change any game file.
+- When the full edition acts, it uses **the game's own actions**, the same buttons a player would press: start an action, buy, sell,
+  equip. Nothing happens until you start a plan or turn a helper on, and **Pause All** stops everything.
+- Fights are tested on a **separate copy** of your character first, never on the real one.
+
+## Features
+
+### Planner: Start it, Track it, or just read it
+- Any mix of goals: items, skill levels, quests, shop purchases, Mastery Guild ranks, enemy kills, "run this action 20 times".
+- Works backwards through every input and unlock, picks the fastest source for each item at **your** rates, and weighs the upgrades
+  worth getting first (tools, gear, shop purchases, Astrology nodes, potions).
+- Every step and every upgrade says **why**: what it's for, how long it takes, what it saves.
+- **Plans adapt**: they re-plan on level-ups, gear you come to own, unlocks, and when a step runs far off its estimate.
+- **Start Plan** (Nova): Nova does each step in the game and tops up what it needs. Start something yourself and it pauses.
+- **Track Plan** (both editions): you play, and the sidebar shows the step you're on, its progress and the time left. It moves on as the
+  game shows each step done, even when you do them out of order. **Mark Done** covers the few the game can't show, like a sale.
+
+![Track Plan on the sidebar](images/03-track-sidebar.png)
+
+![Planning](images/plan.gif)
+
+### Automation (Nova only)
+Optional helpers, each with its own settings, off until you turn them on:
+- **Farming**: keeps your plots growing by the focus you pick, composts and waters, and buys plots that pay
+  for themselves. It never uproots bonus crops or crops it didn't plant.
+- **Ranching**: keeps your enclosures stocked by your focus, repaired and petted.
+- **Bank**: opens chests, nests and geodes, and buries bones for Prayer Points, as they arrive.
+- **Auto-Sell**: sells the game's junk items as they arrive, never anything on your keep list.
+- **Gold making**: the best ways to make gold right now, from scratch, and a run that makes the amount you ask for.
+- **Prayer Points**: gathers a stockpile of Prayer Points the best way you can.
+- **Idle time**: when no plan runs, works through your list (a skill to train, gold, account progress), and fills a plan's waits.
+- **Pause All** stops every helper and the plan at once, and stays paused after a restart.
+
+![Automation](images/04-automation.png)
+
+### Compendium: the whole game, from your point of view
+Every item, enemy, area, dungeon, skill action, shop purchase, pet, quest and game rule, each showing what it means for **you**: what
+you have, what's open, what's safe for you to fight, and the quickest way for you to get something. Names are links, with Back and
+Forward across the whole Compendium, and pins for what you keep coming back to.
+
+![Compendium](images/05-compendium.png)
+![An item: every way to get it, at your rates](images/06-item.png)
+![An enemy: simulated against you](images/07-enemy.png)
+![Clicking through the Compendium](images/compendium.gif)
+
+### Ctrl+S: search everything, from anywhere
+Type part of any name. Results show your status beside each one: *you have 212*, *safe for you*, *open*, *not found yet*.
+
+![Searching](images/search.gif)
+
+### Skills, Loadouts and Masteries
+- Every skill's actions with **your real XP and items an hour**, as you are now, and what each needs and gives.
+- **Loadout**: the best item for every slot of a skill, measured on your rates: what you own, what to get, and Pick to keep your choice.
+- **Ranching enclosures**: every tier with what it needs, what it costs and the pack bonuses its room reaches.
+- **Masteries**: every Mastery Guild task and rank, priced in time, with a plan for the next rank one click away.
+
+![Skills](images/09-skills.png)
+![Skill loadout](images/10-skill-loadout.png)
+![Masteries](images/12-masteries.png)
+
+### Combat simulation and loadouts *(work in progress)*
+Every fight you can reach is simulated on a copy of your character to find where you're safe, the gear worth getting, and the best
+loadout for an enemy. **This is the roughest part of the alpha**: estimates can be off, and simulations take a few minutes in the
+background after loading. It's being improved release by release.
+
+![Combat](images/13-combat-fights.png)
+
+### And also
+- **No Spoilers**: hides what you haven't come across yet on every page, search included, with Show It Anyway for one at a time.
+- **Home**: your session at a glance, where your time went (the game's own statistics), and a picture of your progress to share.
+- **Shop, Quests, Pets, Guide**: every purchase and what its bonus does for you, quests planned in full, and the game's rules read
+  from the game.
+- **Interactive tour**: two minutes on first launch; **?** at the top right shows any page's part of it again.
+
+## Requirements
+- Melvor Idle 2 (alpha) on Windows.
+- [Melvor Mod Loader](https://www.nexusmods.com/melvoridle2/mods/2) **0.3.0 or newer**.
 
 ## Install
-1. Install [Melvor Mod Loader](https://www.nexusmods.com/melvoridle2/mods/2) (0.3.0 or newer).
-2. Unzip this download into the game's `mods` folder, so you have `Melvor Idle 2\mods\Nova\Nova.dll` with the `fonts` folder beside it.
+1. Install Melvor Mod Loader.
+2. Unzip **Nova** or **Nova Planner** into the game's `mods` folder, so you have `Melvor Idle 2\mods\Nova\Nova.dll` with the `fonts`
+   folder beside it.
 3. Start the game and load a character. Nova reads the game's data the first time (about a minute); later starts take seconds.
-4. Open Nova from its button at the top right of the screen.
+4. Open Nova from its button at the top right, or press **Ctrl+N** (change the key in the Mod Loader's Mods menu, F1).
 
-**Updating:** unzip the new version over the old one (close the game first). Your settings, pins and saved plans carry over; Home
-says once what changed, and a saved plan from an older version is planned again when you open it.
+**Updating:** close the game and unzip the new version over the old one. Settings, pins and saved plans carry over.
+**Uninstalling:** delete `mods\Nova`.
 
 **"An Application Control policy has blocked this file"**: Windows Smart App Control blocks mod DLLs that aren't signed yet. Turn it
 off under Windows Security → App & browser control → Smart App Control, or wait for a signed release.
 
-## Your first plan
-Open the **Plan** tab, add a goal (an item, a skill level, a quest, or a skill's next Mastery rank), and press **Plan**. Read the steps and the
-time each one takes, then press **Run** (Nova) or follow the steps yourself (Nova Planner). You can pause, stop or change the plan at
-any time. If you start something else in the game while a plan runs, Nova pauses and says so; **Resume** picks the plan back up.
-**Pause All** (Automation) stops Nova acting on anything until you resume.
+## Known issues (alpha)
+- **Combat** estimates can be off, and fight simulations use some CPU for a few minutes after loading. You can turn them down or off on
+  the Combat page (plans then won't fight).
+- **Long plans** (weeks of game time, many upgrades) can take a while to plan.
+- Chance-based goals (pets, rare drops) are planned on the odds; luck can make them much faster or slower.
+- The game itself is in alpha: after a game update Nova rebuilds what it knows on first start, and says if something it relies on changed.
 
-## Looking something up
-Press **Ctrl+S** (or the magnifier at the top right of Nova's window) and type part of a name. Results show your status beside each:
-*you have 212*, *safe for you*, *open*, *not found yet*. Click one to open its page. On any page, names are links. Back and Forward
-beside the title retrace your steps, and **Pin** keeps an entry on the Compendium's front page. The Compendium tab also has the
-full lists of items, enemies, areas and pets, with filters.
+## FAQ
+**Does Nova change my save or game files?** No. It never writes your save and doesn't modify any game file. It reads the game while it
+runs, and the full edition acts only through the game's own actions.
 
-## Safety
-- Nova never writes your save file. It acts on the game only through the game's own actions, as a player would.
-- Nothing runs until you start a plan or turn a keeper on, and **Nova Planner** never acts on your game.
-- **Pause All** stays paused after a restart.
-- Nova does nothing during offline progress. Plans pick up where they left off when you're back.
-- Fights are tested on a copy of your character first. A plan only fights where you stay above 15% health for 4 hours of game time.
+**Are mods allowed?** Yes: Melvor Idle 2 allows mods, and Nova loads through the community Mod Loader. Nova sits on top of the game: it
+reads it and interacts with it the way you would, and doesn't modify the game, its files or your save, or touch any online service.
 
-## Known limits (alpha)
-- Chance-based goals (pets, rare drops) are planned on the average. Luck can make them much faster or slower.
-- Combat gear tiers are projected a few tiers ahead. Plans find more as you level.
-- Simulating fights uses some CPU in the background. Turn it down or off on the Combat page if your PC struggles (plans then won't
-  fight).
-- The game itself is in alpha. After a game update, Nova rebuilds what it knows on first start.
+**Will it slow my game down?** Planning and fight simulations run in the background. On a modest PC, use the Combat page's lighter
+simulation setting.
+
+**What happens while I'm offline?** Nothing: Nova does nothing during offline progress, and plans pick up where they left off.
+
+**Can I have both editions?** One at a time: both use the `Nova` folder.
+
+## Roadmap
+- Better combat accuracy and faster simulations.
+- Farming rare drops for upgrades on long goals.
+- Signed releases (no Smart App Control step).
+- Whatever you report: issues and ideas decide what comes next.
 
 ## Reporting a problem
-Open an issue on GitHub: [github.com/Xmitty/melvor2-nova/issues](https://github.com/Xmitty/melvor2-nova/issues) (**New issue → Bug
-report**). Paste the text from **Copy Report** on Nova's Home page, with what you did and what you expected. The report holds Nova's
-and the game's versions, your Nova settings, the plan being run and Nova's recent activity. It contains nothing from your save beyond
-item and skill names. Ideas are welcome there too.
+Open an issue: [github.com/Xmitty/melvor2-nova/issues](https://github.com/Xmitty/melvor2-nova/issues) (**New issue → Bug report**).
+Paste the text from **Copy Report** on Nova's Home page, with what you did and what you expected. The report holds Nova's and the
+game's versions, your Nova settings, the plan being run and Nova's recent activity, and nothing from your save beyond item and skill
+names. Ideas are welcome too.
+
+## Disclaimer
+Nova is an **unofficial** mod. It isn't made by, endorsed by or affiliated with Games by Malcs or the makers of Melvor Idle 2.
+
+Nova is in **alpha** and is provided **as is, without warranty of any kind**. **You use it at your own risk.** The author isn't
+responsible for anything that happens to your character, your save, your game or your computer from using it, including lost progress,
+items, gold or time. **Back up your save** before trying a new version.
 
 ## Support Nova
 Nova is free. If it saves you time, you can [buy me a coffee](https://www.buymeacoffee.com/xmitty) (also on Nova's Home page).
 
-## Licence
-Nova is free to use but not open source: please don't re-upload it or reuse its code elsewhere without permission.
-See `LICENSE`.
-
-## Credits
+## Licence and credits
+Nova is free to use but not open source: please don't re-upload it or reuse its code without permission (see `LICENSE`).
 Fight simulation adapts techniques from Springs-Tea's [QoL mods](https://github.com/Springs-Tea/melvor-idle-2-qol-mods) (MIT).
 The UI font is [Inter](https://github.com/rsms/inter) (SIL Open Font License). See `THIRD-PARTY-NOTICES.md`.
