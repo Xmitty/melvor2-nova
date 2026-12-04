@@ -39,8 +39,8 @@ same `Nova` folder.
 
 ## Light on your PC
 - **CPU:** planning and fight simulations run in the background, off the game's own frame. A plan you're waiting on comes first:
-  other background work waits its turn and simulations drop to one thread until it's done. Fight simulation has **Off / Light / Full**
-  (Light: one thread; Full: one per 4 cores, at most 3), and planning has **Quick / Balanced / Thorough**, with a time limit on the
+  other background work waits its turn and simulations drop to one thread until it's done. Fight simulation has **Off / Light / Full / Max**
+  (Light: one thread; Full: one per 4 cores, at most 3; Max: all your cores but 2), and planning has **Quick / Balanced / Thorough**, with a time limit on the
   longest plans.
 - **Memory:** everything Nova keeps in memory has a size limit, so a long session doesn't keep adding to it.
 - **Disk:** about 30 MB in `modsNova` (Nova's copy of the game's data, rebuilt after a game update, and its fight results). Every
@@ -154,7 +154,7 @@ background after loading. It's being improved release by release.
 2. Unzip **Nova** or **Nova Planner** into the game's `mods` folder, so you have `Melvor Idle 2\mods\Nova\Nova.dll` with the `fonts`
    folder beside it.
 3. Start the game and load a character. Nova reads the game's data the first time (about a minute); later starts take seconds.
-4. Open Nova from its button at the top right, or press **Ctrl+N** (change the key in the Mod Loader's Mods menu, F1).
+4. Open Nova from its button at the top right, or press **Ctrl+E** (change the key in the Mod Loader's Mods menu, F1).
 
 **Updating:** close the game and unzip the new version over the old one. Settings, pins and saved plans carry over.
 **Uninstalling:** delete `mods\Nova`.
