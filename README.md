@@ -46,7 +46,7 @@ same `Nova` folder.
 - **Disk:** about 30 MB in `modsNova` (Nova's copy of the game's data, rebuilt after a game update, and its fight results). Every
   file it writes has a limit: the newest 50 plans, 10 update reports, 20 share pictures. Plans you save are yours and never deleted.
 - **Log:** events and failures only, and a repeated line at most every 10 minutes.
-- **Offline progress:** Nova does nothing while the game catches up.
+- **Offline progress:** Nova's turns while the game catches up are a quick check once a game second (Nova Planner: none at all).
 
 ## Features
 
@@ -56,6 +56,7 @@ same `Nova` folder.
   worth getting first (tools, gear, shop purchases, Astrology nodes, potions).
 - Every step and every upgrade says **why**: what it's for, how long it takes, what it saves.
 - **Plans adapt**: they re-plan on level-ups, gear you come to own, unlocks, and when a step runs far off its estimate.
+- **Offline progress** (Nova): the plan keeps going while you're away, also with the game closed; each plan says in green or red whether it can.
 - **Start Plan** (Nova): Nova does each step in the game and tops up what it needs. Start something yourself and it pauses.
 - **Track Plan** (both editions): you play, and the sidebar shows the step you're on, its progress and the time left. It moves on as the
   game shows each step done, even when you do them out of order. **Mark Done** covers the few the game can't show, like a sale.
@@ -63,6 +64,19 @@ same `Nova` folder.
 ![Track Plan on the sidebar](images/03-track-sidebar.png)
 
 ![Planning](images/plan.gif)
+
+![Works offline](images/23-offline-banner.png)
+
+### Plan Library: save, pin, share
+- **Save** any plan with a name, as **more each time** (food, bars: every run gets that much more) or **totals** (a guide that stops at its goals).
+- **Quick Run**: pin plans to the top of the Plan page and the sidebar, one click to run or track.
+- **Share codes**: copy a plan as one line of text. **Import Code** checks the route against your account (as written, with what you
+  lack added in front, or not possible) and shows Nova's own route beside it, so you choose. Codes carry no character data.
+- **Included Plans** come with Nova: Overnight Shrimp, Gathering Basics, Early Agility 1 to 12.
+
+![Plan Library](images/21-plan-library.png)
+
+![Import a plan code](images/22-import-check.png)
 
 ### Automation (Nova only)
 Optional helpers, each with its own settings, off until you turn them on:
@@ -121,6 +135,13 @@ background after loading. It's being improved release by release.
   from the game.
 - **Interactive tour**: two minutes on first launch; **?** at the top right shows any page's part of it again.
 - **Patch Notes** on Home: what changed in each version (also in [CHANGELOG.md](CHANGELOG.md)).
+- **Settings** (the gear): eight themes including two light ones, offline progress, No Spoilers, fight simulation.
+- **Quick calculator**: press **=** anywhere and type a sum (5+5, 1.2m/3, 3(4+5)).
+- **You're playing**: Home and the sidebar show what you're doing yourself and how long your supplies last.
+
+![Settings and themes](images/24-settings-themes.png)
+
+![Quick calculator](images/25-calculator.png)
 
 ![Home](images/01-home.png)
 
@@ -158,13 +179,15 @@ reads it and interacts with it the way you would, and doesn't modify the game, i
 **Will it slow my game down?** Planning and fight simulations run in the background (see [Light on your PC](#light-on-your-pc)). On a
 modest PC, set fight simulation to Light and planning to Quick.
 
-**What happens while I'm offline?** Nothing: Nova does nothing during offline progress, and plans pick up where they left off.
+**What happens while I'm offline?** With Nova (Settings → Offline progress, on by default), your plan and the automations keep going
+step by step while the game works out your time away, also with the game closed: a plan running when you closed it is picked up at
+launch. A step that needs you waits until you're back, and the Plan page says in green or red whether a plan runs offline. Nova Planner
+does nothing offline.
 
 **Can I have both editions?** One at a time: both use the `Nova` folder.
 
 ## Roadmap
 - Better combat accuracy and faster simulations.
-- Farming rare drops for upgrades on long goals.
 - Signed releases (no Smart App Control step).
 - Whatever you report: issues and ideas decide what comes next.
 
