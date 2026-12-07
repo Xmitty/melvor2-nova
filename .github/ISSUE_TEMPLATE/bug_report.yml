@@ -5,9 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting! The report from **Copy Report** (Nova's Home page) is the most useful part: it holds Nova's and the
-        game's versions, your Nova settings, the plan being run and Nova's recent activity, and nothing from your save beyond item
-        and skill names.
+        Thanks for reporting! **Report A Bug** on Nova's Home page copies a report to your clipboard and opens this form: the report is
+        the most useful part. It holds Nova's and the game's versions, your Nova settings, the plan being run and Nova's recent
+        activity, and nothing from your save beyond item and skill names.
   - type: dropdown
     id: edition
     attributes:
@@ -27,8 +27,8 @@ body:
   - type: textarea
     id: report
     attributes:
-      label: Copy Report
-      description: Press Copy Report on Nova's Home page and paste it here.
+      label: Nova's report
+      description: Report A Bug on Nova's Home page copied it to your clipboard. Paste it here (Ctrl+V).
       render: text
     validations:
       required: true

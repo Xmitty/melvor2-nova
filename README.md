@@ -200,7 +200,7 @@ does nothing offline.
 ## Reporting a problem
 Open an issue: [github.com/Xmitty/melvor2-nova/issues](https://github.com/Xmitty/melvor2-nova/issues) (**New issue → Bug report**),
 or use the Bugs tab on [Nexus](https://www.nexusmods.com/melvoridle2/mods/87).
-Paste the text from **Copy Report** on Nova's Home page, with what you did and what you expected. The report holds Nova's and the
+Press **Report A Bug** on Nova's Home page: it copies a report and opens the issue for you to paste it in. Add what you did and what you expected. The report holds Nova's and the
 game's versions, your Nova settings, the plan being run and Nova's recent activity, and nothing from your save beyond item and skill
 names. Ideas are welcome too.
 

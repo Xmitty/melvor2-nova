@@ -3,6 +3,42 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.0.6 · 2026-12-07 · Memory Leak Fixed, Memory Guard and the Crafting Tree
+### New
+- **Crafting Tree:** on an item's page (beside Plan This) and a skill's action, everything it takes to make, all the way
+  down: how many of each part for as many as you want, what your bank covers, and how the rest is had (the skill and level, the
+  shop, a drop). A part with more than one way to get it says how many; pick another and the tree follows it. Search, fold
+  branches, and a side list of everything at the bottom and the actions in an order you can do them.
+- **Report A Bug** (Home, was Copy Report): copies the bug report and opens a new issue on Nova's GitHub to paste it in.
+  When Nova runs into a real problem (fight simulation stopped by the fail-safe, the PC out of memory with the game holding much
+  of it, a part of Nova that switched itself off), a banner across the top of Home says what went wrong, with the same button.
+### Improved
+- **A shorter tour:** the first-run tour is the essentials, 29 steps (it was 64); ? on any page still has all of that page's
+  parts. The top bar's buttons are one step, left to right, and each button's tooltip says more. The open key it named was wrong.
+- **Fewer stutters:** the Gold, Farming and Ranching helpers, the Prayer page and Combat → Upgrades read your actions' rates a
+  little each frame instead of all at once (a quarter-second stall every few minutes is gone). Combat → Upgrades opens about
+  three times faster.
+### Fixed
+- **The game could run out of memory** (a player's 0.0.5 went to swap and crashed). The cause: with the bank's layout Lock on
+  (bank settings), every fight simulation failed to set up and its copy of your character stayed in memory, dozens a minute,
+  until the PC ran out. Copies are now always let go, the Lock no longer gets in the way (your bank keeps it), and a fail-safe
+  stops simulating after 8 fights in a row fail, trying again when your character changes or half an hour later (the Combat
+  page says so). Thanks to the players who reported it. Nova also watches your PC's free memory.
+  When it runs short, fight simulation drops to one thread or pauses and planning uses one thread, until it eases; after big jobs
+  Nova hands the memory it no longer needs back to your PC (about 0.8 GB after a large plan). On a PC with 8 GB or less fight
+  simulation starts at Light, and Full or Max shows a warning with your PC's memory. A simulation copy that failed to load could stay in memory; it's
+  released now. The bug report includes Nova's and the game's memory, so a report shows where it went.
+- **Melee training planned without melee gear while you held a bow:** a Strength goal now tries the melee gear
+  tiers whatever weapon you wear (one test plan went from 165 days to 53).
+- **A gear set's pieces couldn't be turned off one by one** (Plan → Upgrades): each piece of a set the plan takes is listed
+  under it with its own Always / Never; Never on one leaves out the set that needs it.
+- **Idle time could stop after its first task:** once an idle run finished, it took the action that run left going for one you
+  started, and waited ("You're doing another action yourself") until you stopped it. It now goes on to the next task.
+- **Offline progress stopped a plan part way:** a step that went faster or slower than planned (or a new unlock or gear reached)
+  stopped the run until you came back, and the game did your idle action instead. Offline, the plan now carries on, and is
+  re-planned from what you gained when you're back. Only a real problem (a step that can't start, inputs running out, danger)
+  stops it.
+
 ## 0.0.5 · 2026-12-07 · Combat Gear Tiers and a New Combat Page
 ### New
 - **Combat plans climb gear tiers:** a combat level goal (Attack, Strength, Defence, Ranged, Magic, Hitpoints, Prayer, Slayer) now
