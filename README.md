@@ -31,7 +31,7 @@ same `Nova` folder.
 
 ## Nova never modifies your game
 - It **reads** everything from your running game: items, rates, drop tables, requirements, your bank and levels. No wiki, no website,
-  nothing online. That's also why it keeps working when the game updates, and tells you when an update breaks something.
+  no game data from online (the only request is a check for a newer Nova, which Settings turns off). That's also why it keeps working when the game updates, and tells you when an update breaks something.
 - It **never writes your save file**, and it doesn't patch or change any game file.
 - When the full edition acts, it uses **the game's own actions**, the same buttons a player would press: start an action, buy, sell,
   equip. Nothing happens until you start a plan or turn a helper on, and **Pause All** stops everything.
@@ -123,8 +123,11 @@ Straight from the game too: Ctrl+S over any game screen, then follow the links t
 
 ### Combat simulation and loadouts *(work in progress)*
 Every fight you can reach is simulated on a copy of your character to find where you're safe, the gear worth getting, and the best
-loadout for an enemy. **This is the roughest part of the alpha**: estimates can be off, and simulations take a few minutes in the
-background after loading. It's being improved release by release.
+loadout for an enemy. Combat level goals plan the gear tiers a player works up through (melee metals, bows and arrows, staves, wands
+and runes) and wear each where that style trains fastest. **Fights** tries any piece on a fight at a glance, **Simulation** runs one
+fight set up your way, and **Upgrades** says what to put on now and what to get next, with a progression route for weapons, ammo,
+spells, armour and jewellery. Still **the roughest part of the alpha**: estimates can be off, and simulations take a few minutes in
+the background after loading. It's improving release by release.
 
 ![Combat](images/13-combat-fights.png)
 
@@ -135,7 +138,10 @@ background after loading. It's being improved release by release.
   from the game.
 - **Interactive tour**: two minutes on first launch; **?** at the top right shows any page's part of it again.
 - **Patch Notes** on Home: what changed in each version (also in [CHANGELOG.md](CHANGELOG.md)).
-- **Settings** (the gear): eight themes including two light ones, offline progress, No Spoilers, fight simulation.
+- **Bank**: sell, lock and move items, let plans sell above an amount you set, share layouts, and **Organize Bank and Tabs**: a tab
+  for each kind of item, everything in order, previewed first.
+- **Settings** (the gear): eight themes including two light ones, or your own from any of them, offline progress, No Spoilers,
+  fight simulation, and notifications with limits so they never spam.
 - **Quick calculator**: press **=** anywhere and type a sum (5+5, 1.2m/3, 3(4+5)).
 - **You're playing**: Home and the sidebar show what you're doing yourself and how long your supplies last.
 

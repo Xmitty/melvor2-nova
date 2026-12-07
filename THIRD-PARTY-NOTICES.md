@@ -39,3 +39,10 @@ https://github.com/rsms/inter (v4.1)
 
 Nova's UI font. Shipped unmodified as `mods/Nova/fonts/Inter-{Regular,Medium,SemiBold,Bold}.ttf`, with its license as
 `mods/Nova/fonts/Inter-LICENSE.txt` (source: `src/Nova/Assets/Fonts/`). Copyright (c) 2016 The Inter Project Authors.
+
+## ActionQueue (MelvorModLoader repository): idea only, no code
+https://github.com/falorfrozen-cmd/MelvorModLoader (Mods/ActionQueue/Offline.cs)
+
+Nova's offline turns (src/Nova/Adapters/OfflineHeartbeat.cs) follow the approach ActionQueue takes: an item of the mod's own in the
+game's tick list that gives the mod a turn while the game ticks off the main thread, and holding the fight's music handler while it
+does. The code is Nova's own; nothing was copied.
