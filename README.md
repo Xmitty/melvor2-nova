@@ -23,7 +23,7 @@ Get the latest from **[Nexus Mods](https://www.nexusmods.com/melvoridle2/mods/87
 | Plans, Compendium, Skills, Masteries, Combat simulations, every page | ✓ | ✓ |
 | **Track Plan**: you play the plan, Nova follows your progress | ✓ | ✓ |
 | **Start Plan**: Nova plays the plan for you | ✓ | — |
-| **Automation**: Farming, Ranching, bank, selling, gold, Prayer Points, idle time | ✓ | — |
+| **Automation**: Farming, Ranching, bank, selling, gold, Prayer Points, Autopilot | ✓ | — |
 | Can act in your game | Only when you start a plan or turn a helper on | **Never**: the code isn't in this download, and every release is checked for that |
 
 Want Nova to do things for you? Get **Nova**. Want advice and tracking only? Get **Nova Planner**. Install one or the other: both use the
@@ -80,14 +80,14 @@ same `Nova` folder.
 
 ### Automation (Nova only)
 Optional helpers, each with its own settings, off until you turn them on:
-- **Farming**: keeps your plots growing by the focus you pick, composts and waters, and buys plots that pay
+- **Farming**: keeps your plots growing your own crops (per plot type or per plot) or by the focus you pick, composts and waters, and buys plots that pay
   for themselves. It never uproots bonus crops or crops it didn't plant.
 - **Ranching**: keeps your enclosures stocked by your focus, repaired and petted.
 - **Bank**: opens chests, nests and geodes, and buries bones for Prayer Points, as they arrive.
 - **Auto-Sell**: sells the game's junk items as they arrive, never anything on your keep list.
 - **Gold making**: the best ways to make gold right now, from scratch, and a run that makes the amount you ask for.
 - **Prayer Points**: gathers a stockpile of Prayer Points the best way you can.
-- **Idle time**: when no plan runs, works through your list (a skill to train, gold, account progress), and fills a plan's waits.
+- **Autopilot**: when no plan runs, works through your list (a skill to train, gold, account progress), and fills a plan's waits.
 - **Pause All** stops every helper and the plan at once, and stays paused after a restart.
 
 ![Automation](images/04-automation.png)

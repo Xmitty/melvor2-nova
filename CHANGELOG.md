@@ -3,6 +3,191 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.0.8 · 2026-12-08 · Skill Overviews, Compendium Hunting and Your Own Crops
+### New
+- **Skill overviews:** picking a skill opens its own page first: your level and the XP to the next, how long that takes at your best
+  action, the best action, what's running and what unlocks next, its Mastery Guild and XP an hour by action. Pick an action in the
+  middle column for its details; Overview, the list's first row, brings you back.
+- **Action pages, slimmer:** an action keeps what is about it: Plan This and Crafting Tree in its header, its rates, and the Mastery Guild tasks it counts towards (progress, points, Plan for the runs left). Plan a Level, Advance, Find My Next Three, the guild and the XP chart are on the skill's Overview.
+- **Your plots and enclosures:** Farming's overview shows each plot type with what grows in it and how long it has left; Ranching's
+  shows your enclosures: a day's products and food at sell price, what the game's auto-rebuy spends, and each enclosure's animals.
+- **Compendium › Hunting:** your journal as a wiki with your numbers: every animal by place with its journal level and your main product an hour, filters (not caught yet, journal 25, rare species to find, trapless ready), and each animal's page: trapped, biggest and heaviest, the 24 journal levels with each bonus, what a catch gives now and at journal 25, its rare species with your odds and whether you've found them, trapless, and Plan Journal 25.
+- **Compendium › Collectables:** every collectable, found or missing, by where it comes from (rare species trophies, the Sacrificial Anvil, Thieving, a geode), the Hunting guild's unique collectables and rare species tasks, and for each one how to get it, your chance a try, the expected time at your speed, the quickest one you're missing (★) and a plan for even odds.
+- **Compendium › Best Ways:** every way to make gold or get Prayer Points, planned from your levels, gear and bank now and ranked by the
+  average over the amount you set, with Plan It. In both editions; the Gold, Prayer Points and Autopilot pages link to it.
+- **Ranching: Auto-rebuy priced:** Automation › Ranching shows the same enclosures card as Ranching's overview: products, food and the game's auto-rebuy a day, each animal's price, life and next death, and a warning when the next rebuy can't be paid (the game only notes that in its log).
+- **Hunting: At journal 25:** an animal's page shows its time a catch, XP and each product now and with its journal at 25, and how long on that animal it takes to get there, so you can compare animals by where they end up (Bushland against Steppes Rabbit fur).
+- **Hunting: trapless:** animals the game lets you hunt without a trap show each requirement ticked or not, what trapless gives, and the rates with a trap against without. Plans count trapless from the Hunting level where it's met (other requirements as they are now) when it's about as fast, so no traps get made for those catches, and a run turns it on when it's met.
+- **Autopilot (was Idle Time):** the helper that runs your account between plans has a new name and comes first on the
+  Automation page. It can also **Gather Prayer Points**, a round at a time (1,000 by default), the fastest way.
+- **Automation pages, redesigned:** every helper page has a one-line header with its on/off switch and offline pill, then two
+  columns: what it's doing and its lists on the left, its options on the right. The helper cards on top are one thin line each
+  (icon, name, switch); hover one for what it's doing.
+- **Autopilot, reworked:** each list entry is a card that says what it's doing, or why it's skipped and when it tries again
+  (Try now retries at once). An entry with no plan, or a blocked one, is skipped for 30 minutes and the next one runs, instead of
+  holding up the whole list (Skip an entry that fails, on by default).
+- **Offline pills:** ✓ works offline, ~ varies, ✕ doesn't, on every Autopilot entry, on Farming, Ranching, Bank, Auto-Sell and Gold,
+  and on each gold method. Hover one for why.
+- **If you close the game now:** Autopilot shows what offline catch-up would do, in order: your plan up to the first step that needs
+  you, then what stands in until you're back.
+- **Only what catch-up can finish:** with Offline Progress on, an Autopilot entry whose plan would stop offline (a fight that eats by
+  hand) gives way to the next one whose plan wouldn't. On by default; when every entry would stop, the first runs.
+- **While you were away:** Autopilot lists what Nova did through the last catch-up: plan steps, gold made and helper actions, a log with
+  when each line came, and where your plan stopped, with what would take it further. Earlier catch-ups get a line each.
+- **Gold per round** is set in Make gold's card with step buttons (−1M to +1M), and starts at 100,000 on a new list (was 10,000). Changing it no
+  longer restarts the round that's going.
+- **Farming: your own crops:** Automation › Farming › What to grow has a pick for each plot type (Allotments, Herbs, Trees…), and
+  each type opens to a pick per plot, so one type can grow several crops. Nova plants your picks with your compost, waters and
+  harvests them, also while you're away. Out of a pick's seeds, the plot grows its type's pick, then the best for what you grow
+  for, until you have more, so no plot stands empty. Plots you haven't bought are greyed, with their price or Locked.
+### Improved
+- **Fight simulation does less in the background:** gear from your bank and upgrades you could get are tested only while
+  a plan fights or the Combat page is open (fights in what you wear are always tested). Prefer to decide yourself? Combat's ⚙ (or
+  Settings) → Gear Tests → **When I Ask**: they then run only when you click **Check Gear** on Combat › Upgrades, and a running plan
+  doesn't switch your gear to something a test found by itself. After you change gear, the fights in what you now wear are checked first: gear tests wait their turn,
+  and an upgrade round starts only once those fights are back.
+- **Fight simulation, several times faster and smoother:** a round of gear tests that took about 6 minutes takes about 1¼, and the
+  game no longer stutters while it runs. Nova now reuses its fight copies instead of making a new one for each test.
+- **Faster planning:** plans take about a fifth less work to build and half the memory churn (the same plans, sooner), most on long goals like Herblore 99.
+- **Farming 99 sells less it needs again:** a seed sold for a plot and grown again later is now kept.
+- **Agility and Thieving pages:** the damage a failure does is one line now, and the input reads "Damage taken (food pays for it)"
+  instead of Hitpoints.
+- **Compendium header:** its sections are tabs now, larger, the open one underlined; Back and Forward are a small pair beside the title, and the catalog counts line is gone (it shows only while the catalog builds).
+- **Hunting links:** Hunting's overview has Hunting Compendium ›, and each animal In the Compendium ›.
+- **Compendium › Hunting trapless** says what trapless does (no traps used up, the trap's bonuses swapped for the animal's own), lists those bonuses and compares a catch with your trap against trapless.
+- **Plan steps read as what they do:** a fight is tagged Fight and named as one ("Fight Giant Chicken ×120 → 230 Feathers"), the food for it is tagged Food, and step purposes use whole counts ("59 Basic Snare", not "59.12").
+- **Pages open on something:** Skills opens the first skill when nothing is running, and Items and Shop open their first entry, instead of an empty half page.
+- **Compendium › Search** has Hunting, Collectables and Best Ways cards, and the Shop card counts what the Shop page lists.
+- **Compendium › Areas** leaves out the game's placeholder areas (no enemies yet) and lists each kind under one heading.
+- **Compendium › Hunting** lists places from the lowest Hunting level up, and tiny chances read "1 in N" instead of 0%.
+- **Plan Library:** included plans whose levels you're already past say so and go last.
+- **Quests:** a hand-over you have enough for shows its count in green, and a goal's count isn't repeated in its text.
+- **Automation:** Helpers On counts the four Always On helpers, and Pause All is red only when something is running.
+- **Wording:** enemy fights say "Died after 12s" and "simulated 4h" instead of "0 min" and "0 h"; upgrades Nova can't get yet say so instead of "takes roughly ∞"; Best Ways and Home lines are shorter so they don't cut off; "Collectibles" is "Collectables" everywhere.
+- **Bank:** the item panel explains itself before you pick an item, instead of a blank pane.
+- **Skill charts** show the actions you can do first (the top 12 by XP), then the next ones to unlock.
+- **Quests:** the first step of a quest you haven't started is marked First.
+- **Snappier pages:** Combat opens in about half the time (the upgrade list it reads is worked out in the background now, also while a plan is made), and the Guide works out its articles in the background instead of holding a frame every 5 seconds.
+- **Narrow windows:** Automation's helper pages put their options under the list when the window is too narrow for both columns (and switch back when it's widened), and an animal's page in Compendium › Hunting wraps its buttons and its rare species and trapless cards instead of running off the right edge.
+- **Slayer masters** on the Skills page say their tasks are planned from your fights, instead of "Timing not modelled yet".
+### Fixed
+- **Equip to Loadout takes off what you emptied:** a slot you emptied in Fights & Loadouts' gear column (a ring, say) was
+  simulated empty but put back on when you equipped; it now goes into the bank, as tested.
+- **A bow with no arrows says so:** Fights & Loadouts warns when your weapon needs ammo and none is worn, instead of every fight
+  showing 0.
+- **Ranged plans use the arrows they make:** arrows a plan made stayed in the bank when you were already wearing that kind, and a quiver that ran dry mid-fight stayed empty. Fights now top up the worn arrows from the bank as they start and while they run (an empty quiver gets the fight's own arrows back), and plans count the arrows you wear, so they aren't made again.
+- **Plans don't make gear you already have:** a weapon, bolts or armour you wear, or keep in another loadout, could be made again when a plan picked it as an upgrade. Plans now count all your gear, worn and in every loadout, as owned.
+- **Upgrades that save nothing:** an upgrade that saves no time on a plan is fetched after the goal, not before it (Plan Library's Ceedyr A3 read Takes 4h 7m; it's 36s).
+- **Plan step names:** a step names the item it's there for. A Giant Chicken fight for Feathers read "Make 311 Gold Pieces", its coin drops, and looked like combat training.
+- **Rates after a gear change:** Hunting's Journal 25 and trapless figures (Skills page and Compendium) were kept from before a gear, potion or bonus change; they follow it now, and Compendium › Hunting redraws when your stats change.
+- **Home › Recently and the activity log** show only what a player follows: the memory readout every few minutes and other developer lines (simulation passes, gear trials in progress) stay in the log file.
+- **Train my lowest skill offline:** when your lowest skill needs inputs (Prayer, Slayer), nothing stood in for it through catch-up;
+  the next lowest skill with an action that needs no inputs now does.
+- **Selling stock a plan needs again:** a plan could sell what it had to make again later, for example Runite Ore sold while getting
+  an upgrade and then mined again. A limit on such sales also got counted twice, so the plan gathered everything it sold all over
+  again. Plans now keep that stock (Farming 99 on a test character: 177 → 174 days).
+- **Compendium lists** (Items, Enemies, Areas): the entry you open, from the list or from a link, is now the one lit in the list and
+  scrolled into view.
+- The Plan page's buttons wrap on a narrow window instead of running past its edge.
+- **Automation › Farming › Right now:** a plot type with nothing to plant no longer shows the teal dot of one that's growing.
+
+## 0.0.7 · 2026-12-08 · Astrology Events, One-Style Enemies and Smarter Farming
+### New
+- **Enemies only one style can hurt:** the Archery Target and the Wind Drifter (Windy Plains) take damage from Ranged only, and The Sunken
+  Tower's Amalgamations each from one style. Nova now reads this from the game: their page says "Only Ranged can hurt it" (the other
+  styles' columns marked immune), Find Best Loadout tries only the styles that can, plans try a weapon of that style when yours can't
+  hurt it, and "Fight with: Melee" no longer limits a Wind Drifter task to a
+  few kills. When there's no safe setup, the plan says which style it needs.
+- **Astrology events:** Skills → Astrology → a constellation now has an Events section. It shows every observation a study can turn up,
+  including the rare discoveries that open a fishing spot, a combat area, prayers or the Astral spells: what each opens, its chance, about
+  how many studies and how long at your speed, and how many times you've seen it. It also covers the sightings (logs at your level), the
+  rare moons (their bonuses and charges, and the one you're holding) and quest events. Plan makes a spot a discovery opens a goal. No
+  spoilers hides discoveries you haven't made.
+- **Plans use observations:** a goal behind an observation (Moonlit Stream, Crescent Lake, Radiance) plans the studies to see it.
+- **Slayer tasks and coins:** goals that need Slayer tasks on an enemy plan them, and a new setting chooses whether plans may spend Slayer
+  Coins rerolling tasks or keep your coins.
+- **Protection against enemy effects:** Best Loadout and Your Next Steps now try gear, prayers and potions that protect against what an
+  enemy or its area does (a burn, a stun, poison), the shop's area-effect removals, and gear whose own bonuses help in combat (more loot).
+### Improved
+- **Thieving at a busy location:** with Astrology's Ko Major 2, a successful pickpocket can also pickpocket the other people
+  there (a Farmer's neighbour, the Herbalist, drops herb seeds). Nova now counts that loot in rates and plans, lists it under its own
+  heading in Skills → Chances, and says what the node would add when you don't have it. Plans can now weigh Ko Major 2 as an upgrade.
+- **Farming crops:** long Farming plans now also try growing, on each plot kind, the crop worth its seeds rather than the fastest
+  one, and skipping crops whose seeds need another skill trained first (Nightreed). The plan keeps whichever is fastest: Farming 99 on a
+  test character went from 203 to 191 days.
+- **Early combat gear:** a low-level combat plan now gets its first weapon when it pays (Attack 30 starts with a Copper Dagger, 2h 40m
+  instead of 2h 53m), and the next tier's weapon is tried on its own when that tier's armour needs levels you don't have yet.
+- **Slayer task extensions:** plans extend a Slayer task when its enemy gives more Slayer XP than the master's usual tasks and
+  the goal needs more kills than are left (half a reroll's coins for another full task length), as a player does.
+- **Courses and actions above the Hitpoints cap:** an action whose failures hit harder than 99 Hitpoints survives (Climb 7 needs
+  Hitpoints 125) is no longer simply blocked. Nova now plans the Auto Eat tiers that bring it under the cap (Auto Eat 3: Hitpoints 89),
+  with everything those tiers need first. The plan's Upgrades list says it "gets the plan past a block".
+- **Items only a monster drops:** when a step waits on an item from a monster you can't fight safely yet (an Agility course's map, say),
+  Nova now tries gear on that monster straight away, and the plan names it.
+- **Flowers as goals:** a plan for a flower (Marigold) now says why it can't be planned (a flower gives Farming a bonus while grown, not items) and points to Grow
+  flowers.
+- **Crafting Tree: Compact:** a toggle beside Count My Bank shows the tree as icons, each with how many it needs in a round pill on its
+  corner (what's left to get when your bank counts, a check when it covers it), so a big tree fits at a glance. Point at an icon for its
+  details, click to fold it, right-click to open it or pick another way to get it.
+- **Dungeon runs and kills in Statistics:** Home → Statistics → Combat now lists how many times you've completed each dungeon and how many
+  of each enemy you've killed, most first. The game counts both but its own Statistics window doesn't show them.
+- **Kill goals get gear tried for them:** a goal like "50 Wind Drifters" now has upgrades tried on that enemy straight away, instead of
+  only after a first plan blocked on it.
+- **Crafting Tree side column:** a Highest Levels table above In Order lists, per skill, the highest level the tree needs and yours
+  (ticked when you have it). In Order is now a table: step, where, item and how many.
+- **Skills page, one list of drops:** drops that come by chance (a pickpocket's loot, a tree's nests) are listed once, in Chances with
+  how many an hour; Output per hour keeps what every action gives. Click a drop there to open it in the Compendium.
+### Fixed
+- **Never on one piece of a gear set:** setting Elite Fishing Body to Never left out the whole set, so Hat, Pants and Boots weren't
+  bought either. The set bonus needs 3 of its 4 pieces: Nova now makes it from the pieces you haven't set Never. In Plan → Upgrades a
+  set now lists all its pieces in a card under it (in the set, or a spare), each with its own Auto / Always / Never; Never on the set
+  itself turns off only the set bonus.
+- **"Where it comes from" speed bars:** a source you can't use yet (a stall behind a higher Thieving level) no longer shows the full
+  "quickest" bar. The quickest source open to you sets the scale, and a locked one's bar is grey, with a tooltip saying whether it would
+  be quicker once you meet its requirements.
+- **Advance My Account overrated combat gear:** a late-game account could be offered Stone Boots "saving ~687 days". Nova looks only a
+  few dozen levels ahead for skills that fights train, since better areas and gear will change those rates. Fights that also sell their
+  loot weren't recognised as fights, though, so every combat skill was priced all the way to its level cap at today's rates, and any
+  cheap piece of combat gear looked worth months. They're recognised now, so combat skills look ahead only those few dozen levels. Fights that sell their loot also get their
+  spare food and ammo and their stretch breaks, as other fights do.
+- **Hidden unlock requirements:** some actions are locked by the place they're in, not by the action itself. The Wizard's Mage Tower
+  needs Thieving 28 and the Fire Wizard Hat and Robe on your Thieving toolbelt. Skill pages and the Crafting Tree now show these
+  requirements too (the Wizard said only "Thieving 53" before), and the tree lists what else a step needs when you point at it.
+- **Ranching:** an enclosure that still needs its first animals listed their cost as a raw id under "Output per hour". It's now a line
+  of its own: "Once, to stock it: …".
+- **No Spoilers in requirements:** a requirement that names an item you haven't found (a toolbelt item, say) now says "an item you
+  haven't found" instead.
+- **Places you've already unlocked:** an Astrology observation you've made (Midnight Cove's) no longer reads as a lock, so Midnight Cove,
+  Striped Mullet and Mullet Stew are planned.
+- **Combat plans made while Nova was still testing gear:** a plan that started before the gear tests for its goal finished, but
+  ended after, wasn't re-made with their results (a first Magic 99 plan could read 82 days instead of about 53). It's now re-made
+  as soon as they finish, like a plan made while they're still running.
+- **Guild "Find X" tasks after a re-plan:** tasks like "Find Lemon Chest ×5 by Fishing" are counted by the game in a way Nova
+  didn't read, so every re-plan asked for all 5 again, however many you had found. Plans now count the ones already found, and the
+  Masteries page shows them ("4 of 5").
+- **Ranged gear in plans:** Nova tried each bow's fights as if you also had Strength at the bow's level, though Strength does nothing
+  for Ranged. Plans then had to train Strength before using better bows, and Ranged plans stopped at the Maple Bow. Bows are now
+  tried at the levels Ranged fights actually use (Ranged, Defence, Hitpoints).
+- **Grain Mill:** plans that buy the Grain Mill now also buy what it needs first, and weigh it against the other ways to cut what a
+  skill uses (a Cookstation cuts the fish each Cooking XP needs). A Cooking 99 plan is about a day and a half shorter.
+- **Rare drops in plans:** a step that waits on a rare drop said "Luck: 0.0% per action". Chances under 1% now read as the game shows
+  them: "Luck: 1 in 1,250 (0.08%) per action".
+- **Runes and arrows stay in your bank:** plans no longer sell runes or ammo, made or dropped (Magic 99 sold 443 Fire Runes for 885
+  gold, then made them again), and no longer use a bank full of runes to train another skill (Runecrafting turning your runes into
+  staves). Fights still use them. To let plans sell some anyway, set Sell above for that item on the Bank page.
+- **Account Progress makes runes and ammo:** when training that makes runes or arrows is within 10% of the fastest way, Account Progress
+  plans use it, and the step says what it gave up. Fastest plans are unchanged.
+- **Food cooked for later:** a plan that stopped mid-way for an upgrade could sell the food it had cooked for a later step, then cook
+  it again (Ranged 60 sold its Perch). It now keeps what the rest of the plan will use.
+- **Upgrades got first say what they save:** an upgrade a plan gets early because it speeds up the upgrades after it said "saves 0s"
+  (Cooking 99's Cooking Potion). It now shows how much faster the whole plan is with it (here 15h 43m).
+- **Prayer plans:** burying bones is one click in the bank, and plans now count it that way (a Prayer 99 plan spent 8 days "burying").
+
+## 0.0.6.1 · 2026-12-07 · Toolbelt fix
+### Fixed
+- **Toolbelt items could go missing:** when Nova swapped a toolbelt item (or a piece of skilling gear) for another, the item taken
+  off could rarely fail to return to your bank. Nova now puts items on and takes them off through your bank, the same way the game does.
+
 ## 0.0.6 · 2026-12-07 · Memory Leak Fixed, Memory Guard and the Crafting Tree
 ### New
 - **Crafting Tree:** on an item's page (beside Plan This) and a skill's action, everything it takes to make, all the way
