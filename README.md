@@ -141,7 +141,7 @@ the background after loading. It's improving release by release.
 - **Bank**: sell, lock and move items, let plans sell above an amount you set, share layouts, and **Organize Bank and Tabs**: a tab
   for each kind of item, everything in order, previewed first.
 - **Settings** (the gear): eight themes including two light ones, or your own from any of them, offline progress, No Spoilers,
-  fight simulation, and notifications with limits so they never spam.
+  fight simulation, compact mode (only Nova's mark on the game screen), and notifications with limits so they never spam.
 - **Quick calculator**: press **=** anywhere and type a sum (5+5, 1.2m/3, 3(4+5)).
 - **You're playing**: Home and the sidebar show what you're doing yourself and how long your supplies last.
 

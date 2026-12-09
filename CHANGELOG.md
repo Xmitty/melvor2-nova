@@ -3,6 +3,45 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.0.9 · 2026-12-09 · Compact Mode, Safer Selling and Your Reports Fixed
+### New
+- **Compact mode** (Settings › General): Nova's bar at the bottom of the game shrinks to just Nova's mark, which opens Nova, and
+  the small Nova icons on the game's start buttons are hidden. Everything else works the same.
+
+### Improved
+- **Rare-drop farming keeps going:** a level-up or new gear during a long fight no longer stops it to cook a full supply of food again:
+  Nova keeps fighting with the food on hand and makes more when it runs low (issue #6).
+- **Food you already have:** a fight now eats the food in your bank that heals at least as much as the one it would cook (Trout and
+  Perch before more Mackerel) before making any more. Weaker food is left alone, and so is your stock in fights that earn gold (like
+  every gold-making step, they don't spend what you already had).
+- **Faster:** plans are made with about 5% less work (same plans), and the Combat page opens quicker the first time.
+- **Farming: grow what you have fewest of:** a new "Grow for" choice, Fewest in bank, plants in each plot type the crop you hold
+  least of among those you have seeds for, so low and high level herbs and food stay stocked (issue #10).
+- **What Autopilot works toward:** while advancing your account, the log says which upgrade Nova chose and why, when the run
+  starts and whenever it switches to another (issue #11).
+- **Selling things you already have is now safe:** the Make Gold switch is now called "Sell spare gear I already have". It sells only
+  spare copies of gear and tools you need one of (extra drops from fights and Thieving), and keeps one of each. Food, ammo, runes,
+  potions, stardust, permits, and anything a recipe, an upgrade or a shop purchase you haven't bought yet uses are never sold this way.
+  Before, turning it on let plans sell anything in your bank (issue #8). Plans May Sell Above on the Bank page still frees a single item.
+
+### Fixed
+- **Selling with placeholders:** with the game's Automatic Item Placeholder on, selling drops, plan sell steps, Auto-Sell and Auto
+  open/bury did nothing, as every stack counted as a placeholder. A placeholder now keeps its slot and the items sell; locked stacks
+  are still never touched. A sale that fails is now said in the log (issue #7).
+- **Autopilot through a closed game:** a run Autopilot started now carries on through the time the game is closed, as your own plans
+  do (issue #9).
+- **Memory-leak warning on Full simulation:** the "fight-simulation copies weren't let go" warning could show while nothing was held,
+  when copies were released faster than memory was cleaned up (issue #12).
+- **Training a combat style you don't wear:** with a sword on and a bow in your bank, a Ranged goal below level 20 could say "No way to
+  train Ranged": Nova only tried your bow on fights when the Combat page asked. A plan that names a combat skill now has your own gear
+  in that style tried on every enemy, and re-plans with it.
+- **No spoilers and worn gear:** gear you wear (arrows fired down from the bank, say) could be hidden as "not found yet".
+- **Games in other languages:** Nova recognised the shop's bank space, global bonuses and Auto Eat tiers by their English wording, so in a
+  game set to another language (Chinese, say) plans didn't see those upgrades and Nova held its automation, reporting that "the game's
+  wording changed". It now reads them from the game's data, in any language (issue #4).
+- **Upgrade steps said "Goal":** the steps that get an upgrade (gear for a fight, say) read "Goal: Attack level 10" or "1 Copper Boots ·
+  Goal: 1 Copper Boots", as if you had asked for them. They now say what they're for ("Attack level 10 · for Copper Scimitar and Armour").
+
 ## 0.0.8 · 2026-12-08 · Skill Overviews, Compendium Hunting and Your Own Crops
 ### New
 - **Skill overviews:** picking a skill opens its own page first: your level and the XP to the next, how long that takes at your best
