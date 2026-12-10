@@ -3,6 +3,58 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.0.10 · 2026-12-10 · Account Rules, Spend Only Earned Gold and Your Reports Fixed
+### New
+- **Copies to keep** (Automation › Gold, under "Sell spare gear I already have"): choose how many of each spare item Nova keeps
+  when it sells spares. It starts at 1, as before.
+- **Account Rules** (Home and the Plan page): a window for this character's rules. Untick skills that must never gain XP and combat
+  styles never to fight with (a 1 Defence pure, Ranged only, a skiller), or pick a preset. It shows which stances are left and why a
+  skill can't be trained any more; every plan, Autopilot and the helpers go around the rules, and a goal they rule out says which rule, with a button to open them. Presets: Melee Only, Ranged Only, Magic Only, 1 Defence Pure, Skiller.
+- **Spend only gold Nova earns** (Automation › Gold): the gold you have when a plan starts stays put, so savings aren't spent on easy
+  upgrades. Plans, Autopilot and goals to buy something make the gold they spend first, and so do Farming plots and Ranching land and
+  enclosures. Upkeep that keeps Farming and Ranching going still spends, down to their own Gold to keep. Off by default.
+- **Zoom the Crafting Tree:** − and + beside Compact zoom the tree out and in (50% to 150%); click the number for 100%.
+
+### Improved
+- **Used in shows what you make:** on an item's Compendium page, each recipe that uses it now reads "uses → makes" (Raw Glowfin:
+  1 → 6 Glowfin Bait), with both rates an hour and a "Makes" line naming the product and anything else it takes. Before, the row
+  showed only how many of this item one action uses, which looked like it made just one.
+- **Requirements, ticked once you have them:** what an action, purchase or piece of gear needs now shows the same way everywhere
+  (Skills, Compendium items, Shop, Ranching, hover cards): ✓ once you meet it, ✗ with your level while you don't. Before, most pages
+  only said "Needs …" while it was locked, and a shop purchase's need (Achieve Veteran Crafter) never said whether you had it.
+- **Your own gear tried sooner:** when Nova tries the gear in your bank on your fights, it now tests each weapon on every fight
+  before moving to the next, so the game has fewer weapon swaps to process. On a 30-fight account it finishes in 24 s instead of
+  29 s, with the same picks.
+
+### Fixed
+- **Sell above amounts win:** an item you let plans sell above an amount on the Bank page (say, sell Adamant Platelegs above 5) now
+  keeps that amount with "Sell spare gear I already have" on too. Before, the switch could sell it down to 1.
+- **Gear in your loadouts:** copies in your combat loadouts count toward the copies kept and are never sold. Before, a plan could count
+  on selling a spare that was really in a loadout, and the sale didn't happen.
+- **Times Found:** an item's page said "Never" for everything, and Found counted only what's in your bank. It reads the game's own
+  count again (Coal: 1,993 all time).
+- **No spoilers:** pets you have stayed hidden and quests not unlocked yet showed; both were never read from the game.
+- **Quest fights that kill you first** (issue #13): a quest kill like Tree Trimming's Tainted Treant blocked with "no fight is safe"
+  without Nova ever trying it with more Hitpoints and Defence or eating by hand, because you died before the first kill. It's tried
+  now, and the Simulator lists the quests' story enemies too.
+- **What Nova works toward, in the Log** (issue #11): "Advancing your account: working toward …" never reached the Log, though 0.0.9
+  wrote it. It now shows under Plan. So do the Grain Mill's "making …", the offline summary when no plan ran, a plan's background
+  steps and "Tried on … for its guild task", which were left out the same way.
+- **Astrology majors that need levels first** (issue #14): a plan for a second or later major node (Hyden Major 2) now trains the
+  levels its remaining minor nodes need (Prayer 20 for Hyden A2 and B2) and counts that in the time. Before, it only looked at the
+  easiest minor nodes, which you usually have already, so the run paused at "not enough minor nodes" on every re-plan. Nova's node
+  picks now choose the nodes the plan trains for.
+- **Imported plans that fight in your own gear:** a shared plan code for a combat goal could read "can't be followed" on the very account
+  that made it, when the plan fought in gear you already own (Fight Magic Cow in Stone Boots). Such fights are found now.
+- **Stance in the Simulator** (issue #15): the Stance choice under Your Setup showed only with a magic weapon. It shows for every
+  weapon now, so you can compare the same gear in each stance.
+- **Stacks you wear on a toolbelt count** (issue #16): Starfall Sightings Logs, potions and bait worn on a skill's toolbelt now count
+  as yours, so a plan gathers only what it's short of. Before, a plan asked for 505 more logs with 187,000 on the Mining toolbelt. Logs
+  a plan gathers later go onto the worn stack when the step that uses them starts.
+- **Why nothing took over** (issue #9): when a plan finished and Autopilot didn't take over, the Log said "Autopilot is off" even
+  when Autopilot was on but held because you had stopped one of its runs (Resume on Automation → Autopilot), or Nova was paused. It
+  names the real reason now.
+
 ## 0.0.9 · 2026-12-09 · Compact Mode, Safer Selling and Your Reports Fixed
 ### New
 - **Compact mode** (Settings › General): Nova's bar at the bottom of the game shrinks to just Nova's mark, which opens Nova, and
