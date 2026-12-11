@@ -3,6 +3,67 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.0.11 · 2026-12-10 · Auras, Saved Plans in Autopilot and Your Animals
+### New
+- **Auras helper** (issue #17, Automation, off until you turn it on): auras wait until you activate them, and while you hold one no
+  other of its kind rolls. With Auras on, Nova activates a held aura once it pays: each skill's own Aurora (the game's Rare Events
+  panel: Smithing Aurora and the rest, 3 hours of that skill) when you train that skill; Astrology's Aurora when you start an action,
+  Blue Moon and Blood Moon when you fight. An aura you pause stays paused. The page lists each aura with what it gives and what uses
+  its charges.
+- **Gold in Account Rules** (both editions): Spend only gold Nova earns, Sell spare gear I already have and Copies to keep, the same
+  settings as the Gold page. The Nova Planner edition had no way to set them before.
+- **Sacrificial Anvil in Account Rules** (on the Gold line): "Use the Sacrificial Anvil", on by default. The first of any item you
+  haven't found yet is still made normally, so Completion counts it.
+  Untick it to keep every item a plan crafts (Completion, selling later).
+- **Your animals** (Ranching): pick what each land keeps, like Farming's crops, so different lands can keep different animals.
+  Nova fills its free room with your pick, feeds and pets it, and a plan never sells it; "Don't stock it" leaves the room empty.
+  Can't feed or afford your pick? The land stocks by what you stock for until you can. The enclosure list shows each land's pick.
+- **Buy animals** (Ranching, on by default): off, Nova buys no animals for idle time and still feeds, repairs and pets what's there.
+  A plan that needs an animal still buys it.
+- **Run a saved plan** (Autopilot): add any Plan Library plan to the list. A plan saved with totals runs until you have them, and
+  again once you've used some. One saved to get more each time takes one turn a pass: it runs once, then the next one gets its
+  turn, so a list of them is worked through in turn instead of the first one holding Autopilot. "Edit in Plan Library" opens it.
+- **See where a plan uses the Sacrificial Anvil.** A violet Anvil badge marks each Anvil step (and the group it's in), named by its
+  recipe ("Rune Defender ×250") with the gold it pays. A line under the plan's numbers says how many recipes use it, with how many
+  steps and how long, and a button to Account Rules; hover a step for what you get instead of the items.
+
+### Improved
+- **Potions fit the step.** When a step starts, a potion you wear that does nothing for that action (a Mining Potion P1-A on Rune
+  Essence, a Smithing potion meant for smithing while smelting) is swapped for one in your bank that helps, or taken off so it isn't
+  used up for nothing. A slot you left empty stays empty, potions a plan needs later are never put on, and your potions go back on
+  when the run ends. The log says each swap.
+- **Smithing guild tasks use the Sacrificial Anvil.** The game counts Anvil crafts for "Create Recipe ×N" tasks, so once the Anvil is
+  unlocked plans do those tasks with it: gold and a little more XP instead of thousands of items nothing needs. Items a plan needs
+  are still made normally.
+- **Guild gear from fights** ("Find and equip"): locked dungeons whose unlock a plan can reach (kills, Slayer tasks) are now simulated,
+  and fights that drop guild gear but aren't safe yet are tried with more Hitpoints and Defence, so a rank plan can train for them.
+- **A guild rank out of reach says so up front**, with how many points can be planned and what's missing, instead of planning a long
+  route and blocking at the end. The Masteries task list shows "not yet" (hover for why: often gear from a fight not safe yet) or
+  "by hand" where it showed "—".
+
+### Fixed
+- **Ranged and Magic on Slayer tasks** (issue #18): a Ranged or Magic goal trained on a master's Slayer tasks judged your current
+  task by its Slayer XP against the tasks' Ranged XP, so nearly every task looked slow: Nova rerolled it again and again while your
+  Slayer Coins lasted, then fought the task it kept in melee. The task is now fought in the style the goal trains (your bow) and kept
+  or rerolled by that style's XP. A task with no safe fight known in that style yet is left alone, not rerolled.
+- **A potion you wear** (issue #16): its bonus counted for the whole plan though each use takes a potion, so a plan with one worn
+  looked faster than it was (3,000 Stardust: 2h 35m with a Mining Potion worn, against 3h 26m without). Plans now weigh a worn potion
+  as they do one in your bank: kept when it's worth its potions, including just the ones you have.
+- **Held auras:** the Astrology events card said a new aura replaces the one you hold. The game rolls no other aura while you hold one;
+  the card says so now.
+- **Fights with an aura active:** an active Blue Moon, Blood Moon or Combat Aurora went into the combat simulations (for part of the
+  fight only) and changed what they were keyed on, so turning one on or off re-ran every fight test. Fights are now simulated without auras.
+- **Selling potions you wear** (issue #8): a gold run planned while another plan ran counted potions worn on a toolbelt (or gear in a
+  loadout) as made by that plan, so it planned to sell them; the sale found none in the bank and the run looped. Worn and loadout
+  copies are now yours from the start and never sold.
+- **Idle crops cleared again and again** (issue #8): a plan step waiting for seeds a later step makes cleared Nova's idle crops every
+  few seconds, without planting its own, and idle time replanted them (losing the seeds each time). Idle crops are now cleared only
+  when the plan's crop can go in their place.
+- **Ranching ran out of food:** "Only animals I can feed" added an animal when the bank held one feeding's worth, so the food could
+  run out long before the animal's life ended. It now adds one only when the bank holds its food for its whole life (up to a week),
+  after what the animals already there will eat.
+- Bug reports now say your gold settings (sell spare gear, spend only earned).
+
 ## 0.0.10 · 2026-12-10 · Account Rules, Spend Only Earned Gold and Your Reports Fixed
 ### New
 - **Copies to keep** (Automation › Gold, under "Sell spare gear I already have"): choose how many of each spare item Nova keeps
