@@ -31,7 +31,8 @@ same `Nova` folder.
 
 ## Nova never modifies your game
 - It **reads** everything from your running game: items, rates, drop tables, requirements, your bank and levels. No wiki, no website,
-  no game data from online (the only request is a check for a newer Nova, which Settings turns off). That's also why it keeps working when the game updates, and tells you when an update breaks something.
+  no game data from online (the only requests are a check for a newer Nova, which Settings turns off, and phone notifications
+  through ntfy if you turn them on). That's also why it keeps working when the game updates, and tells you when an update breaks something.
 - It **never writes your save file**, and it doesn't patch or change any game file.
 - When the full edition acts, it uses **the game's own actions**, the same buttons a player would press: start an action, buy, sell,
   equip. Nothing happens until you start a plan or turn a helper on, and **Pause All** stops everything.
@@ -140,8 +141,11 @@ the background after loading. It's improving release by release.
 - **Patch Notes** on Home: what changed in each version (also in [CHANGELOG.md](CHANGELOG.md)).
 - **Bank**: sell, lock and move items, let plans sell above an amount you set, share layouts, and **Organize Bank and Tabs**: a tab
   for each kind of item, everything in order, previewed first.
+- **Notifications** (Settings): popups in a screen corner you pick, watches on items and skill levels ("tell me at 1,000 Oak Logs"),
+  one summary of what came in while you were away, a desktop widget that opens up, and phone notifications through ntfy (off unless
+  you turn them on).
 - **Settings** (the gear): eight themes including two light ones, or your own from any of them, offline progress, No Spoilers,
-  fight simulation, compact mode (only Nova's mark on the game screen), and notifications with limits so they never spam.
+  fight simulation, compact mode (only Nova's mark on the game screen), and notifications.
 - **Quick calculator**: press **=** anywhere and type a sum (5+5, 1.2m/3, 3(4+5)).
 - **You're playing**: Home and the sidebar show what you're doing yourself and how long your supplies last.
 
@@ -180,7 +184,7 @@ off under Windows Security → App & browser control → Smart App Control, or w
 runs, and the full edition acts only through the game's own actions.
 
 **Are mods allowed?** Yes: Melvor Idle 2 allows mods, and Nova loads through the community Mod Loader. Nova sits on top of the game: it
-reads it and interacts with it the way you would, and doesn't modify the game, its files or your save, or touch any online service.
+reads it and interacts with it the way you would, and doesn't modify the game, its files or your save, or touch the game's online services.
 
 **Will it slow my game down?** Planning and fight simulations run in the background (see [Light on your PC](#light-on-your-pc)). On a
 modest PC, set fight simulation to Light and planning to Quick.

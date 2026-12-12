@@ -3,6 +3,72 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.0.12 · 2026-12-11 · Notifications, Watches and More Guild Tasks
+### New
+- **Notifications, rebuilt (Settings → Notifications).** News that comes together arrives together ("3 things just now"), and the
+  same drop again adds up ("Oak Log ×5") instead of a popup each. New things to hear about, each with its own switch: a goal of
+  your plan reached, Autopilot moving to its next task, food running low by time left at the rate you eat it (and out of food),
+  an action's supplies running low, a death in a fight, Mastery Guild tasks done and ranks reached (for the skills you pick), an
+  item found for the first time, and one summary after offline catch-up instead of a burst. Urgent news (bank full, idle, out of
+  food, a death) can skip the limits.
+- **Watches.** Ask to hear when you have at least N of an item, when it's down to N, when N more came in or N were used, each
+  time one drops, or when a skill reaches a level; once or every time. Each watch shows its progress and, when what you're
+  doing moves it, about how long until it's there, in Settings and on the desktop widget. Watch on an item's Compendium page,
+  or right-click it in the Bank, to start one; Edit changes one.
+- **Nova popups.** Small cards in a corner of the screen you pick (any monitor), for as long as you set and as see-through as you
+  like; a click brings the game forward. The idle one stays until you're back.
+- **Phone notifications through ntfy (off unless you turn it on).** Set a topic (New Topic makes a private one) and the free
+  ntfy app shows Nova's notifications on your phone. It's the only thing Nova ever sends from your computer: the notification's
+  title and text, to ntfy.sh or your own ntfy server. Send everything there, or only what needs you (idle, a death, a full bank,
+  out of food).
+- **The desktop widget opens up.** ⌄ on the widget shows your goals, next steps, the helpers (plots ready, animals), food and
+  supplies, your watches and recent notifications. Click it to bring the game forward.
+- **Hunting guild tasks with bait or "without failing" are planned.** "Trap 120 Steppes Rabbits using bait" plans cooking the
+  bait and trapping with it, and the run turns the animal's bait on for those catches (and off for plain ones, so the bait isn't
+  used up elsewhere). "Without failing" counts catches whose first trap holds, so the plan traps enough for the misses.
+- **More Mastery Guild tasks are planned.** Astrology's "unlock N major / minor nodes in total" (the cheapest nodes, counting
+  the ones you have), Hunting's "find N unique rare species / collectables" (the likeliest animals, counting what you've found),
+  and Ranching's "own 1 of an animal" and "pet N animals" (the Ranching helper's Pet animals setting does the petting). Owning 22
+  or 44 of one animal at once isn't planned yet.
+- **Slayer tasks from a master you haven't had a task from yet.** An unlock that needs "complete N tasks on an enemy" from a
+  master you have no task from now plans the levels, then the master's tasks as they come, instead of stopping with "can't plan
+  yet".
+- **When Memory Is Low (Settings › Fight Simulation).** Pause (as before), or Keep Going on One Thread down to 512 MB free, with a
+  warning that the PC can slow down and the game can crash if it runs out.
+
+### Improved
+- **Lighter planning on big goals.** Upgrade trials share more of their working data: a sixth less memory churned while planning
+  (fewer garbage-collection pauses in game), the same plans.
+- **Enemy drops have column headings.** The Compendium's drop table shows Amount, Chance, Half within and Per hour over their
+  columns (hover one for what it means), instead of one line above the table. Gold Pieces shows its coin icon there.
+
+### Fixed
+- **Fight simulation paused with plenty of memory left on bigger PCs.** It paused under 8% of the PC's memory free (2.6 GB on a
+  32 GB PC), though a fight copy needs the same few hundred MB on any PC. It now pauses under 1 GB free at most and drops to one
+  thread under 2 GB at most; 8 GB PCs are unchanged. While paused, Home, Plan and Combat say so instead of a time left that
+  never came, and the hover says how much the game uses and when simulation goes on.
+- **The Skills page opened empty during a fight.** With a fight running it now opens on the first skill's overview.
+- **Home's While You Were Away stayed empty after a launch.** What offline progress gave when you opened the game now shows.
+- **The Plan page could be wider than a small window.** Its Bank Room line now fits.
+- **A step made again what had already come.** When a later step's item turned up early (a lucky drop, a byproduct, an earlier
+  step that made more than planned), Start Plan still ran that step for its full amount. It now passes a step whose items are
+  already in the bank and makes only the rest of one that's partly covered, as Track Plan did. Crops planted early don't count.
+- **54 items said "No known way" though the game gives them.** A goal Nova can't plan now says where the item comes from:
+  Sacrificial Anvil collectables and Hunting trophies with their odds ("Golden Egg (c) is a rare find when trapping Wild Chicken,
+  about 1 in 4,500 traps"; Dragon Platelegs (c) about 1 in 3,000,000 Anvil crafts), and anything else by its source ("comes from
+  Deep Mine"), such as Thieving targets that hit harder than your auto-eat covers and Agility course reward boxes.
+- **Steps waited for a crop they didn't need.** A step selling or using logs the plan had just cut waited until a tree crop that
+  also gives logs was harvested (Farming 99 waited 25 days for Hard Oak Trees). A step now waits only for the harvest its stock
+  doesn't already cover: Farming 99 is 22 days shorter (172 → 150 days).
+- **Plans that pick up an upgrade midway lost count of what they had done.** Guild task counts ("gain N", "run N") and the first
+  craft of a new item started over after that point, so Prime Smith made "the first Dragon Dagger" twice. They carry on now.
+- **Seeds sold, then gathered again.** A level plan could sell stock it would need for its own training later (Farming 99 sold
+  2,467 Cauliflower Seeds for a tree plot, then spent 10 days cutting Yew Trees for nests to get them back). What a level goal
+  trains with is kept now.
+- **A shared plan's check came out shorter than the plan.** Reading a plan code back counted its shop buys as free (Smithing +25:
+  58 minutes under the plan for 5,865 Buckets of Sand). It times them as the plan does now, and its notes name items by their game
+  names ("28 Mahogany Log").
+
 ## 0.0.11 · 2026-12-10 · Auras, Saved Plans in Autopilot and Your Animals
 ### New
 - **Auras helper** (issue #17, Automation, off until you turn it on): auras wait until you activate them, and while you hold one no
