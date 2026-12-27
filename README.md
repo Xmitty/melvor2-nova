@@ -184,7 +184,7 @@ few minutes in the background. After that Nova only tests what's new. It's impro
 3. Start the game and load a character. Nova reads the game's data the first time (about a minute); later starts take seconds.
 4. Open Nova from its button at the top right, or press **Ctrl+E** (change it in Nova's Settings → Keys, or the Mod Loader's Mods menu, F1).
 
-**Updating:** close the game and unzip the new version over the old one. Settings, pins and saved plans carry over.
+**Updating:** close the game and unzip the new version over the old one. Settings, pins and saved plans carry over. Don't delete the old `mods\Nova` folder first: they are in it.
 **Uninstalling:** delete `mods\Nova`.
 
 **"This mod did not start: Nova"**: the reason is in `MelvorModLoader.log`, next to `Melvor2.exe` in the game's folder, on the line with
