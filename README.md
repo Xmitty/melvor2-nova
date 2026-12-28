@@ -123,7 +123,7 @@ Straight from the game too: Ctrl+S over any game screen, then follow the links t
 - Every skill's actions with **your real XP and items an hour**, as you are now, and what each needs and gives.
 - **Loadout**: the best item for every slot of a skill, measured on your rates: what you own, what to get, and Pick to keep your choice.
 - **Ranching enclosures**: every tier with what it needs, what it costs and the pack bonuses its room reaches.
-- **Masteries**: every Mastery Guild task and rank, priced in time, with a plan for the next rank one click away.
+- **Masteries**: every Mastery Guild task and rank, priced in time. Plan your next rank with one click, or tick tasks from several guilds and plan them together.
 
 ![Skills](images/09-skills.png)
 ![Skill loadout](images/10-skill-loadout.png)
@@ -184,7 +184,7 @@ few minutes in the background. After that Nova only tests what's new. It's impro
 3. Start the game and load a character. Nova reads the game's data the first time (about a minute); later starts take seconds.
 4. Open Nova from its button at the top right, or press **Ctrl+E** (change it in Nova's Settings → Keys, or the Mod Loader's Mods menu, F1).
 
-**Updating:** close the game and unzip the new version over the old one. Settings, pins and saved plans carry over. Don't delete the old `mods\Nova` folder first: they are in it.
+**Updating:** close the game and unzip the new version over the old one. Don't delete the old `Nova` folder: your settings, pins and saved plans are in it.
 **Uninstalling:** delete `mods\Nova`.
 
 **"This mod did not start: Nova"**: the reason is in `MelvorModLoader.log`, next to `Melvor2.exe` in the game's folder, on the line with

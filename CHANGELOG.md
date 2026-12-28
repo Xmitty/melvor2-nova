@@ -3,6 +3,53 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.4.2 · 2026-12-27 · The Mac fix, faster plans, and Masteries rebuilt
+### New
+- **Masteries: a new page.** Pick a task and it opens beside the list: its work, what it needs first, the other tasks the same runs count for, and Plan This Task. Your next rank stays on top with Plan Rank. With Select you can tick tasks from as many guilds as you like and plan them all with one button.
+- **Automation: leave plots empty.** Every crop list on Automation › Farming has "Leave empty", for a plot type or a single plot, so Nova can look after your crops and stay out of the compost bins. Plans may still use the plots when they need them.
+- **Pets: the drop rate.** Each pet says its chance per XP, and per run and per hour of the best way you can train its skill now. Its odds show the whole climb to 99 next to what's left from your level.
+### Improved
+- **Every page cleaned up.** Numbers say what they are, headings and rates read the same everywhere, and long hover texts are a line per choice. Automation's settings are one plain line each, and the Guide explains rules in words and examples instead of formulas.
+- **Every page fits the smallest window.** Saves and Home ran off the right edge there, an action's details on Skills were cut off, and some names were cut to a few letters.
+- **Shop, Areas, Time Savers and Saves.** Worth Buying has room, Areas has one strip of filters and a menu for the kind of place, and Time Savers and Saves have striped rows. On Time Savers, click a heading to sort.
+- **Time Savers and the Shop count an upgrade from the level you can buy it at.** One that needs level 95 no longer claims the time of every level before it, or gets charged for training them.
+- **Best Ways: Food and Prayer Points say what's best right now.** Both led with the best way over a long run, which can need a day of training first. Best Long Run no longer asks for weeks of training to gain 1%.
+- **A long plan says the day it will be done.** A plan of 23 days said "Done around Mon 14:05"; it now says the date.
+- **Astrology picks right under Start.** A plan that waits for your node picks shows them at the top instead of far down the page.
+- **Skills: a Hunting animal shows its journal level and rare species.** The journal level is at the top, next to actions an hour, and Chances lists each rare species with its base chance, yours and how many an hour. The rare species on Compendium › Hunting now say they use your chance.
+- **Skills: the chart shows what opens next.** Its dashed bars are the next actions by level. One huge locked action used to squash all the others.
+### Fixed
+- **Mac: the crash since 0.3.3.** Nova asked .NET to hold off its memory clean-ups while fights are simulated, and a bug in .NET on Macs could damage the game's memory when it did. Nova no longer does that on a Mac. Windows is unchanged.
+- **Long plans make the game stutter far less.** The planner built the same fights over and over, and the game stood still for up to a second at a time to clean up after it. On our test save, planning Herblore 52 to 77 takes 20 seconds instead of 52, and the longest freeze went from about a second to a tenth of one.
+- **No more frozen second after your character loads.** Nova now reads nearly all of the game's rules while the game is still starting.
+- **Your plan goes first.** While Nova makes a plan you're waiting for, fight simulations and gear checks you didn't click wait until it's done. After a potion on your combat toolbelt ran out, fights that were done already are no longer simulated again.
+- **Below Prayer 50, sets no longer pray two prayers at once.** The second prayer slot opens at Prayer 50, but Find Best and plans could pick a set with two before that, and the fight would not start. Nova also said a potion had run out when it was on your toolbelt; a fight that will not start now says the real reason.
+- **Account Progress stays close to the fastest plan.** It could spend days on upgrades that didn't help the plan: Herblore 52 to 77 took 7 days 17 hours on our test save, with Fastest at 3 days 16 hours. Nova now finds the fastest plan first, then adds lasting upgrades within your limit, and the same goal takes 4 days 12 hours. Hover the Upgrades tile to see the difference.
+- **Plans know your rare species chance.** A goal that needs a rare Hunting species, like a Tame Elk or the Dreamtail for Unfortunate Teller, was timed at the game's base chance. Plans now use yours, and count that it grows as the catches level the animal's journal.
+- **Limited gold methods use what you have.** With one picked on Best Ways, a gold run left your Sightings Logs in the bank and went to Astrology to find new ones first. It now uses everything the method needs from your bank, then makes the rest of the gold the fastest other way. A 2 million gold run with 258 logs went from 6 days 12 hours to 5 hours 39 minutes on our test save. Plans still never use a limited method for gold unless you pick it. (Thanks Clam!)
+- **No more plans that never finish.** Planning a Mastery Guild rank, like Apprentice Mage, could go on forever and keep part of your CPU busy until you closed the game. The one we found now takes 8 seconds.
+- **A new character's first Crafting levels.** The plan got Leather for 27 crafts and needed 35, so it stopped there while you were away.
+- **Plans count what a source needs before it can start.** Coal from Dense Cave was priced as if you could go there today, though it takes a map and 50 laps of a trail first. Plans also no longer count on chests they can't get, or on a second star node being free.
+- **Plans weigh an auto-eat upgrade against the Hitpoints it spares you.** A plan could train Hitpoints for days without looking at Auto Eat 2 a few minutes away. On our test save The Ivory Athenaeum went from 11 days 20 hours to 2 days 14 hours.
+- **One blocked fight no longer spoils the whole plan.** While one fight had no safe setup yet, a plan took no upgrades at all. Right after a launch, the quest Cold Plunge read 16 days 20 hours on our test save, and now reads 2 days 22 hours. The fights a plan waits for are also tested first, and Nova plans again as soon as one can be won.
+- **Fights count the food you own.** They were priced as if all their food had to be cooked first, even with thousands in the bank, so plans passed over the better one. On our test save, 20 million gold went from 6 days 16 hours to 4 days 4 hours.
+- **Gold runs sell the right things.** A run that swapped your gear for its own could sell what it took off you as if it had made it. And a plan from Your Bank Can Make stopped selling once it had made the extra gold; it now sells everything it made.
+- **Plan 100 Kills plans 100 more.** The buttons on Enemies, Areas and Combat asked for a total, so with 100 kills behind you the plan had nothing to do. Plan 1 Run did the same.
+- **Typing an amount works.** 5,000,000 in Gold per run could turn into 1,000 or into 10 billion. Every number field now takes 5000000, 5,000,000 or 5m.
+- **Numbers look the same on every PC.** On PCs set to German, French, Swedish and other regions, Nova mixed "1.234" with "2.5k" on one page, and amounts in a copied note could come back wrong.
+- **One thing, one number.** GP/H left out an enemy's loot on Enemies and Areas, the tiles on Best Ways left out what a way uses up, and the time left on a step differed between Home and the plan. Enemies and Areas could also show a fight in another of your setups than Combat, even call an enemy not safe that Combat had a safe setup for. They now agree on every page.
+- **A skill's best action is one you can keep doing.** Skills, Time Savers and the Guide could call a one-off the best, like a repair that uses up a rare drop, and measured everything else against it. One-offs now carry a Limited tag.
+- **Best Ways ranks what you can make.** Food and bones already in your bank counted as made, so one you had thousands of could top the list. Nova's Choice is the best way you can start now, and names what makes the gold.
+- **Plan steps say what they are for.** A sale shows what that sale brings, a guild task names its task, and a Slayer task counts kills instead of the gold its enemy drops. A group shows its real time when steps run side by side, and the plan drawer's bar follows time, not steps. While Autopilot runs the plan on the page, its button is Make It Yours, not Start Plan.
+- **"This session" is the whole session.** XP and gold only went back 4 hours, and gear a plan put on or took off counted as used or gained.
+- **Bank Flow and Plan Needs show what really came in and went out.** Gear a plan put on counted as sold, and Plan Needs said 0 of 7,997 Prayer Points with 79,000 in hand.
+- **Combat:** the food list says Same when a difference is only luck, throwing weapons in your hand count as yours, and a slot's list names what the fight wears.
+- **Skill loadouts don't count a shop tier twice.** Including two tiers of the same upgrade added the lower one's bonus again.
+- **Masteries: a task's time counts what you own.** 30 laps of Arena 1 read 3 hours 20 minutes for a plan of 29 minutes. A course that is easy to fail now says the chance of getting through it on one try.
+- **The Crafting Tree picks the right source.** It suggested opening Black Dragon Chests for one Dragon Bone when the dragon itself always drops one.
+- **Locked things say why.** Animals and recipes the game shows only during a quest now name the quest and its step, a locked Agility course says its level (and Skills names the right one as next), and Quests no longer says "Not Possible yet from Here" when a plan can do it.
+- **Smaller ones:** nothing says 100% before it's done, Farming counts plots instead of kinds of plot, Statistics names your currencies, and the Guide's enemy list shows each enemy's style again.
+
 ## 0.4.1 · 2026-12-26 · Honest plan times, safer selling, and four pages rebuilt
 ### Improved
 - **Pets is a wall of portraits.** Every pet at once, each in a ring that fills with the share of players who have it at your XP, the one you're closest to first. Pick one for its odds at any level, how far even odds
