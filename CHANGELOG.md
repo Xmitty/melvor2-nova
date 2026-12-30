@@ -3,6 +3,120 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.5.0 · 2026-12-30 · Account & Game Guides
+### New
+- **Account & Game Guides: written guides for your account and every skill.** What to do on a new account, what is worth rushing and what can wait, goals for each stage, the order to open Astrology in, and a guide for each skill. They read your game: steps tick themselves, words show their card and open their page, and Plan starts a step. Pin any part and it becomes a note over the game.
+- **Guides know when the game changed.** Names, levels and amounts come from your game. If an update changes something a guide's advice rests on, that part says so and shows what changed.
+- **Write your own guides, in the game.** Start from nothing, from one of Nova's, or from one a friend sent you, with a preview beside the text as you type. Lists help you: `/` for a kind of line, `[` for a link to an item, enemy, quest or skill, `{` for a number read from the game. Goals tick themselves, and it's saved as you go.
+- **Share a guide anywhere.** Export copies it for another player's Nova, or as plain Markdown for Discord, Reddit or a website. Share Check lists what it still needs, and Send to GitHub copies it and opens a form, so other players can find it there.
+- **A guide format other mods and websites can use.** It's described on GitHub with an example and a small free reader, so guides can move between tools.
+- **Combat potions only where they're worth it.** Nova now tests every fight without a potion first, and plans one only where the fight isn't safe without it or it clearly helps, after the time it takes to make. Two new choices on the Plan page, under How Nova Plans: Combat Potions (Never, When Worth It, Always) and Potion Supply (From Bank Only, Brew More). They cover everything a fight uses up from your toolbelt. Potions you already have are used up first where they help. Your own potion comes off for fights that don't need it, and goes back on when the plan ends.
+- **Never Get: a list of upgrades Nova must leave alone.** Plan page, How Nova Plans, Advanced Options: search any upgrade and add it, and no plan gets it, Let Nova Choose and Autopilot included. What you set as a goal yourself is still planned.
+- **Best Gold, Best Food, Best Prayer Points and Time Savers moved** to Account & Game Guides, next to the old Guide, now called Game Rules. The Compendium's Best Ways tab shows you the way.
+- **No Spoilers covers the guides.** With it on, the guides are blurred until you click Show Guides.
+- **Night Sprints: their reward boxes are counted and planned.** The boxes come for finishing in time, so Nova works out how many of your runs make each limit. Gilded Marks, and the Gilded Agility outfits made with them, can now be a goal.
+- **"Running low" news for a fight's ammo, runes and potions.** Notifications say how long they last at the rate you use them, what happens without them, and when they run out. Same switch as other supplies.
+- **Rare drops come with their odds.** News of a first-ever item or a drop you watch says the chance it had, like 1 in 250 a kill.
+### Improved
+- **Next Best Move names what really saves the most.** It now adds up the training time an upgrade takes off all your remaining levels, starting from the gear you have. On our test save it used to suggest a rank worth 59 days of work; now it leads with one that takes seconds and saves over two days. Upgrades you can get in under a minute say so, and every card shows what it saves and what it takes. The star nodes you could unlock now are one row that says what they save together.
+- **Fight steps say why they use a potion, or why not:** "6% faster here, worth the time to make", or "2% faster here, not worth the time to make". A long fight planned without prayers says why too.
+- **Bank tabs can be deleted with items in them,** with a right-click: the items go to a tab called General, and your layout is saved first. No middle mouse button needed.
+- **A Combat Level page says how combat level works:** the formula for each combat style, and yours in each (Game Rules, Combat).
+- **The Prayers page says how Prayer XP works:** the formula, and what a hit gives at each damage and prayer cost (Game Rules, Combat).
+- **Training plans count the XP you get from making the materials.** Where one skill makes its own materials, like Smithing's bars or Cooking's bases, Nova picks the method that is fastest with both. Cooking 35 to 45 on our test save went from 3h 57m to 3h 36m.
+- **Plans can open areas behind an Agility technique,** like Sea of Sand or Storm Valley: the technique is trained first. Their fights and dungeons are simulated ahead, as for other locked areas.
+- **Plans with six goals or more find a better order.** They were done as listed. Three more levels in every skill on our test save take 118 hours instead of 127, and five more in six combat skills 49 instead of 51.
+- **Plans say how far your bank reaches:** "Your bank lasts until level 69; from there the plan gets more Coal", on the first step of a skill's training. It counts what is made from your materials too.
+- **Fewer repeated steps.** Training one thing over several levels is one step, with its materials made once before it.
+- **Plans pick the best trap for Hunting.** They always used the one selected in the game, usually the basic one. Better traps catch faster and last longer, so plans now use them where that beats the time to make them, starting with those in your bank.
+- **Plans on a far-along account come sooner,** and Cancel and Use This Plan Now answer at once. Both used to wait for the round of upgrades being tried.
+- **A new character starts fresh, even with a name you used before.** Settings, automations and account rules of the old one stay with the old one.
+- **Better weapons get a fair test.** A new weapon of the style you fight in is now tried with your prayers and potions, so plans no longer pass over it.
+- **No Spoilers covers more.** Next Best Move, Time Savers, the upgrades a plan weighed and what a helper needs no longer name items you haven't found.
+- **Combat: whose XP it is.** The XP column shows the skill's picture beside each number, and all of a fight's XP when you hover.
+- **If Nova has to stop, it says so.** Its window used to vanish without a word when something went badly wrong, most likely after a game update.
+- **Fewer repeated fight simulations.** Nova no longer tests the same upgrade twice on one fight. A level that only lets you wear something you own looks for your best gear, without checking every fight again. After a restart all your saved fights are kept.
+- **Better Ranged and Magic gear from a big bank.** Find Best and plans used up their tries on weapons before they got to the armour of every style.
+- **Autopilot moves on when something fails.** An entry it can't plan or finish steps aside for a while, its row says why, and the rest of the list goes on. It used to plan the same one again every minute.
+- **"Train my lowest skill" while you're away** goes on to the next lowest skill, instead of training one all night.
+- **Automatic saves leave room for yours.** Autopilot's no longer push out the ones from before your own plans, and a save that can't be read back never takes a good one's place.
+- **Mac: simulations no longer wait for memory that isn't short.** macOS reports little free memory on purpose, and Nova paused for it.
+- **Traditional Chinese covers nearly all of Nova.** The half that still showed English was made from the Simplified lines, in the words players used before. Corrections are welcome.
+### Fixed
+- **Below Prayer 50, plans no longer stop on "couldn't turn on" a prayer.** Fights saved by an older version could still pray two prayers with one slot open, and gear upgrades were tried on them, so a plan could pick a fight the game refused to start.
+- **Training plans weigh everything a method needs first.** Some went for a faster method with weeks of unlocks before it. A new character gains most: Crafting 5 takes 19 minutes instead of 6 hours, and Hunting 30 under 3 hours instead of 8½.
+- **An upgrade no longer counts where you can't wear it.** The Forbidden Library needs a Fire Wizard Hat on your Thieving toolbelt, but plans still counted a Balaclava's Stealth there, in the same slot. The same for every action that needs an item of its own. After such a step, what you wore before goes back on.
+- **Slayer plans no longer reroll task after task.** A plan could become a single reroll, repeated until your Slayer Coins ran out, on enemies you kill with ease. Nova now rerolls only for a task it could do, and the step says so when it is your "Fight With" setting that rules one out.
+- **A potion you wear in combat no longer rules out every fight.** If Nova had no way to get more of it, it called every enemy unsafe: no Slayer task, no combat training.
+- **Advance My Account says why it picked an upgrade.** A plan for 200 throw hammers looked like it had no reason. The plan sidebar and the Plan page now say which skill it speeds up, and by how much.
+- **A fight where one hit can kill you is never called safe.** A few fights looked fine for hours because the big hit hadn't landed at a bad moment yet.
+- **More of a plan goes on while you're away:** quest steps, extending a Slayer task, and a master's first task. When a step runs short of something only a fight drops, the plan's own safe fight gets more, and a fight low on food gets more made. Long Herblore and Ranching plans could stand still for the rest of the night.
+- **Long Slayer plans no longer stop while you're away when Prayer Points run out.** Nova gets more, also from a fight the plan had for later, if that one is known to be safe for you now.
+- **Combat training on Slayer tasks goes on all night.** A task with no safe fight, and no coins to reroll it, stopped the plan until you were back. It now trains on its other safe fights.
+- **Bad luck no longer ends a night.** A step short of the same thing for the fourth time stopped the plan, even when it was nearly done. It now goes on for as long as it gets closer.
+- **A missing potion no longer stops a night.** When the herbs for a skill's potion run out, the plan goes on without it, only slower.
+- **Woodcutting plans no longer count Overgrowth.** Its bonus on a bush runs out as you cut, but a plan made at that moment counted on it to the end.
+- **A fight near its end no longer pauses over your last food.** With 1 or 2 left, Nova stopped and planned the same fight again until the run paused, even when that was plenty for the last kills.
+- **A plan picked up after a restart goes on where it was.** It keeps the kills it had counted, doesn't grow a crop twice, and what it made stays its own to sell.
+- **Paused means paused.** An Autopilot run you paused started again a minute later. Pause All could end by itself when a fight simulation finished, and changing a rule restarted a plan that had stopped because you died.
+- **Plans with crops wait less.** A step waited for a whole harvest even when your bank and the steps before it covered what it needs, and crops and animals now start as early as the plan shows.
+- **A fight that turns out unsafe is left at once,** and the plan looks for another way.
+- **Nova no longer takes your armour off for a fight in another style.** For a Magic fight it swapped your weapon, took off the armour that didn't fit, and put on only what lay in your bank. It now fills every slot from all the gear you own, your other loadouts too.
+- **Fights for a stance task use that stance.** A stance left on by an earlier step could send the XP to another skill, and the kills didn't count.
+- **Kill goals count the food and Prayer Points you already have.** Plans picked a fight as if all of it still had to be made. On our test save, 2,000 Harpies take 6h 20m instead of 7h 5m.
+- **Food no longer comes from something you'd need that food to unlock.** A plan for 30,000 Sand Scorpions said it was blocked and took a 10 day detour.
+- **Fights in a plan start in the gear they were tested in.** After a fight that needed another set, your plan's own gear goes back on, without a new plan. A fight that's only safe with its potion now stops when that potion runs out.
+- **A step slower than planned** no longer makes a new plan every ten minutes.
+- **Agility plans counted too many failed tries,** on some courses six times too many. They are shorter now and need less food.
+- **Arenas, night sprints and trails: a better technique counts there too.** Plans didn't see that you fail less on them with a higher technique, so they never trained one first. On one of our test saves, 20,000 Arena Reward Tokens take 15 hours instead of 25.
+- **An upgrade for an empty second slot says so.** A plan that made Tracker's Band I while you wore III looked like a step back. It now says it goes in your empty slot, and what stays on.
+- **Requirements no longer show another character's progress.** A plan on a new character could say "Gain 200 / 200 Normal Logs" with none cut yet. It now just says what is asked.
+- **Slayer plans count the real length of a master's tasks.** Rank goals read too short, some by half.
+- **New characters: Ranching plans.** A plan that needed gold first could come out blocked, or ask for a shop count again from the start when you already had part of it.
+- **A new plan starts fresh.** One with other goals no longer leaves out upgrades the last plan got stuck on.
+- **Thieving and Agility: only the game's auto-eat eats.** Nova no longer eats by hand to push through a course or a target. It keeps food selected, eats once before starting a step where a single failure could kill you, and stops in time.
+- **Dying in Thieving or Agility pauses your plan too,** and says what you lost.
+- **Farming for Guild Tasks also works at load and while you're away** (#54). Nova didn't know the tasks yet at that moment and planted the best XP crop everywhere. A plot type with no task you have seeds for now says it goes by XP. Ranching has the same fix, and each land says why when another animal would be the better pick: the game's auto-rebuy, feed or gold.
+- **Your own spell comes back** after a fight that used another one.
+- **Two-handed weapons come back too.** After a fight with a weapon and shield, a two-handed weapon of yours could stay off.
+- **No step for an upgrade the plan never uses.** A plan could start by putting on a Mining Potion and never mine.
+- **Best Loadouts no longer shows old results under a new name.** Changing XP to Kills or Gold with the cards open kept the old cards, so XP an hour read as kills an hour. It now asks for a new search.
+- **Next Best Move sees upgrades that add to gear you have.** One that gave less than a piece you already hold counted for nothing, and Pest Control could be worth days without ever being named.
+- **Potions are tried by what they do.** Nova picked the few it tests by sale price, and they all sell for about the same, so the strongest were often left out.
+- **Spare Prayer Points are used in every fight they can be.** In a fight that started in new gear, the prayer sometimes never went on.
+- **Your Plan Library keeps every plan.** One saved by an older Nova could vanish from the list; it now opens by its goals.
+- **Helpers leave your plan's things alone.** Autopilot's fillers and the helpers no longer spend the gold, seeds or items a running plan is saving up.
+- **Your account rules hold everywhere,** in suggestions and helpers too, and a plan code from another player is checked before it runs.
+- **Your plan goes first, also before the lists.** Best Gold, Food, Prayer Points and Time Savers now step aside while Nova makes a plan you're waiting for, and fight simulations wait while the game works out your time away.
+- **Fight simulation makes way at once** when you click a fight, make a plan or pause it.
+- **Best Gold rates a way by its own work.** A way that needs training first had that training counted in its GP an hour. The time the training takes now stands beside it.
+- **A Slayer task on an enemy you block** never comes, however often you reroll. A plan that needs one kept rerolling; it now says to unblock the enemy.
+- **Quest fights you must train for first** could read as never safe after a big round of gear tests. Nova had dropped its own tries with more levels.
+- **Combat upgrades from the shop or Astrology:** some showed the fight's old result instead of their own. They are now tested.
+- **Re-simulate tests the gear you own again too.** It checked your fights but skipped your own gear until a level or a new piece, and so did a game update.
+- **Combat counts the Prayer Points your bones really give,** with your bonuses. It showed the plain amount.
+- **Gear sets go by the game's own groups.** Hard Leather is no longer mixed with Hard Elk Leather, and sets work in every language.
+- **Upgrades that change nothing** are no longer suggested. A rounding in the game's numbers made them look useful.
+- **Collectables: the right odds.** A collectable from the Sacrificial Anvil read 1 in 12, its share among the anvil's collectables. It now shows the real chance, such as 1 in 600,000. Thieving collectables count your own bonuses. Rewards from the anvil, Astral Offerings, Starfall and rare catches say which skill they belong to and what a try is.
+- **One way to say a drop's chance:** a percentage from 10% up, "1 in N" below, and never 100% for something that can miss.
+- **Luck Board: fairer.** Kills in dungeon runs you lost or left no longer count as tries, since those enemies drop nothing, and a catch's loot is counted by its size.
+- **Skills: Measured vs Estimate waits before it judges.** A rare drop read a red -100% until the first one came. It now says Too Early until enough were due.
+- **Worth Over Time says what it counts:** your bank and gold, not the gear you wear.
+- **Scroll bars no longer touch the column beside them.**
+- **If your character's settings or your account rules can't be read, Nova starts paused,** with its helpers off. A damaged list of saves never makes it delete anything.
+- **Two games open at once** no longer overwrite each other's watches, account rules and sell allowances for different characters.
+- **What you reveal with Show It Anyway** no longer shows on your other characters.
+- **Playing in another language:** plans no longer count on a shop item only the game's testers can buy.
+- **After a game update, one broken part stays one broken part.** If the game changed something Nova uses, only that part is missing, Home says which, and the rest keeps working until a newer Nova is out.
+- **Fights measured before a game update are never taken for new ones,** on any character. Nova treats them as estimates and measures them again.
+- **After a game update, fewer false changes.** Requirements were listed as changed when only your own progress had moved.
+- **A plan that runs out of a crop while you're away grows more of it.** Long Slayer and Prayer plans could stand still all night for want of herbs.
+- **A plan from another player gets what you lack first.** A star node, key, tool or guild rank they had and you don't, or kills and runs they had done, are added before the step that needs them. It used to start and stop there.
+- **Slayer plans go by your choices and blocks.** With Auto-Eat Only, a plan no longer counts tasks eaten through by hand, but the coins to reroll them. Enemies you block aren't counted as tasks.
+- **An Autopilot run you paused stays paused** when you close the game, and comes back with Resume.
+- **A mill that waits for the next harvest** is no longer taken for one that has stopped.
+- **Playing in another language:** about a hundred sentences that were put together from pieces are whole now, so they can be translated. Wrong Traditional Chinese words, like the one on the Saves tab, are corrected.
+
 ## 0.4.2 · 2026-12-27 · The Mac fix, faster plans, and Masteries rebuilt
 ### New
 - **Masteries: a new page.** Pick a task and it opens beside the list: its work, what it needs first, the other tasks the same runs count for, and Plan This Task. Your next rank stays on top with Plan Rank. With Select you can tick tasks from as many guilds as you like and plan them all with one button.

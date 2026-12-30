@@ -52,6 +52,6 @@ Copyright 2018 The Fraunces Project Authors; Copyright (c) 2012 Brian J. Bonisla
 ## ActionQueue (MelvorModLoader repository): idea only, no code
 https://github.com/falorfrozen-cmd/MelvorModLoader (Mods/ActionQueue/Offline.cs)
 
-Nova's offline turns (src/Nova/Adapters/OfflineHeartbeat.cs) follow the approach ActionQueue takes: an item of the mod's own in the
+Nova's offline turns (src/Nova/Adapters/Acting/OfflineHeartbeat.cs) follow the approach ActionQueue takes: an item of the mod's own in the
 game's tick list that gives the mod a turn while the game ticks off the main thread, and holding the fight's music handler while it
 does. The code is Nova's own; nothing was copied.

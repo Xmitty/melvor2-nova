@@ -60,6 +60,9 @@ same `Nova` folder.
 - Works backwards through every input and unlock, picks the fastest source for each item at **your** rates, and weighs the upgrades
   worth getting first (tools, gear, shop purchases, Astrology nodes, potions).
 - Every step and every upgrade says **why**: what it's for, how long it takes, what it saves.
+- **Combat potions only where they're worth it**: a step says how much faster a potion makes the fight, or why it goes without. Never, When Worth It or
+  Always is your choice, and so is whether plans may brew more.
+- **Never Get**: list the upgrades no plan may buy.
 - **Future You**: drag along a plan's timeline to see your levels, your bank and what you'll be doing by then.
 - **Plans adapt**: they re-plan on level-ups, gear you come to own, unlocks, and when a step runs far off its estimate.
 - **Offline progress** (Nova): the plan keeps going while you're away, also with the game closed, Slayer tasks with a safe fight included; each plan says in green or red whether it can.
@@ -102,13 +105,24 @@ Optional helpers, each with its own settings, off until you turn them on:
 ### Compendium: the whole game, from your point of view
 Every item, enemy, area, dungeon, skill action, shop purchase, pet, quest and game rule, each showing what it means for **you**: what
 you have, what's open, what's safe for you to fight, and the quickest way for you to get something. Names are links, with Back and
-Forward across the whole Compendium, and pins for what you keep coming back to. **Best Ways** ranks the ways to make gold, Prayer Points and
-food from your levels, gear and bank, with everything each one needs counted.
+Forward across the whole Compendium, and pins for what you keep coming back to.
 
 ![Compendium](images/05-compendium.png)
 ![An item: every way to get it, at your rates](images/06-item.png)
 ![An enemy: simulated against you](images/07-enemy.png)
 ![Clicking through the Compendium](images/compendium.gif)
+
+### Account & Game Guides
+- **Written guides** for your account and every skill: what to do first, what is worth rushing, what can wait, and goals for each stage.
+- They **read your game**: steps tick themselves, names open their page, and **Plan** starts a step. Pin any part as a note over the game.
+- **Write your own in the game**, with a preview as you type: from nothing, from one of Nova's, or from one a friend sent you. Export it for another player's Nova, or as plain Markdown for Discord or a website. [How to write one and send it in](guides/writing/README.md), with [community guides](guides/community/README.md) to copy. The file format is [open to other tools](guides/format/README.md). When a game update changes something a guide rests on, that part says so.
+- **Best Gold, Best Food, Best Prayer Points and Time Savers**: the best ways from your levels, gear and bank, with everything each one needs counted.
+- **Game Rules**: how the game works, read from the game.
+
+![A stage of the account guide](images/33-account-guide.png)
+![A skill's guide, with your next steps](images/32-skill-guide.png)
+![Writing a guide in the game](images/guide-editor.gif)
+![Time Savers](images/34-time-savers.png)
 
 ### Ctrl+S: search everything, from anywhere
 Type part of any name. Results show your status beside each one: *you have 212*, *safe for you*, *open*, *not found yet*.
@@ -148,8 +162,7 @@ few minutes in the background. After that Nova only tests what's new. It's impro
   or restore one as a new character.
 - **Stealth Mode** (Settings › Visuals): hides everything Nova adds to the game's screen, for clean screenshots.
 - **Home**: your session at a glance, where your time went (the game's own statistics), and a picture of your progress to share.
-- **Shop, Quests, Pets, Guide**: every purchase and what its bonus does for you, quests planned in full, and the game's rules read
-  from the game.
+- **Shop, Quests, Pets**: every purchase and what its bonus does for you, and quests planned in full.
 - **Interactive tour**: two minutes on first launch; **?** at the top right shows any page's part of it again.
 - **Patch Notes** on Home: what changed in each version (also in [CHANGELOG.md](CHANGELOG.md)).
 - **Bank**: sell, lock and move items, let plans sell above an amount you set, share layouts, and **Organize Bank and Tabs**: a tab
@@ -168,6 +181,12 @@ few minutes in the background. After that Nova only tests what's new. It's impro
 - **You're playing**: Home and the sidebar show what you're doing yourself and how long your supplies last.
 
 ![Settings and themes](images/24-settings-themes.png)
+
+![The seven living themes](images/themes.gif)
+
+![Your bank as a map](images/35-bank-map.png)
+
+![Notes that tick themselves](images/37-notes.png)
 
 ![Quick calculator](images/25-calculator.png)
 
@@ -199,7 +218,7 @@ few minutes in the background. After that Nova only tests what's new. It's impro
   or off, on the Combat page (plans won't fight while they're off).
 - **Long plans** (weeks of game time, many upgrades) can take a while to plan.
 - Chance-based goals (pets, rare drops) are planned on the odds; luck can make them much faster or slower.
-- Mastery Guild ranks that need Slayer-task or chance tasks say how many points short a plan falls.
+- A Mastery Guild rank that needs a fight you can't win safely yet says how many points short a plan falls.
 - The game itself is in alpha: after a game update Nova rebuilds what it knows on first start, and says if something it relies on changed.
 
 ## FAQ

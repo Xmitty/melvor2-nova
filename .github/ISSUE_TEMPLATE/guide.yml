@@ -1,0 +1,40 @@
+name: Send in a guide
+description: A guide you wrote, for Nova or for the community folder. Or a correction to one of Nova's.
+title: "Guide: "
+labels: [guide]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for writing one! [Write and share a guide](https://github.com/Xmitty/melvor2-nova/tree/main/guides/writing) shows how it works.
+  - type: dropdown
+    id: place
+    attributes:
+      label: Where should it go?
+      options:
+        - Community guides, here on GitHub
+        - In Nova, for every player
+        - It corrects one of Nova's guides
+        - I'm not sure
+    validations:
+      required: true
+  - type: textarea
+    id: guide
+    attributes:
+      label: The guide
+      description: In Nova, open the guide's menu and press Copy Guide Text. Then paste it here.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How do you know?
+      description: What you tested, on what kind of account, or where the numbers come from. For a correction, what was wrong.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you send it
+      options:
+        - label: I wrote it in my own words. It may be shown here and in Nova with my name on it, and edited for that.
+          required: true

@@ -1,0 +1,147 @@
+{
+ "title": "My First Dawnsteel Bar",
+ "summary": "One of each thing a guide can hold.",
+ "by": "Somebody",
+ "help": "my own plans",
+ "about": "Smithing",
+ "game": "0.11.9",
+ "format": 1,
+ "place": "guides",
+ "order": 3,
+ "parts": [
+  {
+   "lines": [
+    {
+     "kind": "text",
+     "text": "A line about what this is for. It goes on over two lines, and stays one paragraph."
+    }
+   ]
+  },
+  {
+   "title": "Before You Start",
+   "slug": "before-you-start",
+   "lines": [
+    {
+     "kind": "task",
+     "text": "200 [Coal](Coal)"
+    },
+    {
+     "kind": "task",
+     "text": "**A better tool.** It pays for itself.",
+     "goals": [
+      "Mining 25",
+      "buy SteelPickaxeHead"
+     ]
+    },
+    {
+     "kind": "note",
+     "text": "Something to know first. It goes on too."
+    }
+   ]
+  },
+  {
+   "title": "The Way There",
+   "slug": "the-way-there",
+   "restsOn": [
+    "ArtisanRecipe/DawnsteelBar",
+    "IronOre"
+   ],
+   "lines": [
+    {
+     "kind": "level",
+     "text": "**[Coal](Coal), and with it Steel.** Stockpile it now.",
+     "of": "Coal"
+    },
+    {
+     "kind": "level",
+     "text": "**Dawnsteel.** Each bar takes {Coal in ArtisanRecipe/DawnsteelBar}.",
+     "of": "70"
+    },
+    {
+     "kind": "choice",
+     "text": "Buy what you can.",
+     "of": "Speed"
+    },
+    {
+     "kind": "choice",
+     "text": "Make everything yourself.",
+     "of": "Gold"
+    },
+    {
+     "kind": "levels",
+     "of": "Smithing",
+     "from": 50
+    },
+    {
+     "kind": "task",
+     "text": "**Get to level 70.** What it does for you.",
+     "number": 1,
+     "goals": [
+      "Smithing 70"
+     ]
+    },
+    {
+     "kind": "task",
+     "text": "**Finish the [first quest](MQ1).**",
+     "number": 2,
+     "goals": [
+      "quest MQ1"
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "**A Smaller Heading**"
+    },
+    {
+     "kind": "number",
+     "text": "First this.",
+     "number": 1
+    },
+    {
+     "kind": "number",
+     "text": "Then this.",
+     "number": 2
+    },
+    {
+     "kind": "bullet",
+     "text": "One thing"
+    },
+    {
+     "kind": "bullet",
+     "text": "Another, with a web page that's left out"
+    },
+    {
+     "kind": "table",
+     "rows": [
+      [
+       "What",
+       "Where"
+      ],
+      [
+       "[Coal](Coal)",
+       "Mining"
+      ],
+      [
+       "{level of Coal}",
+       "Its level"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Before You Start",
+   "slug": "before-you-start-2",
+   "lines": [
+    {
+     "kind": "majors",
+     "of": "Terra"
+    },
+    {
+     "kind": "text",
+     "text": "Two parts may have the same name: this one's link is \"before-you-start-2\". HTML is left out."
+    }
+   ]
+  }
+ ]
+}
