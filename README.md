@@ -62,7 +62,8 @@ same `Nova` folder.
 - Every step and every upgrade says **why**: what it's for, how long it takes, what it saves.
 - **Combat potions only where they're worth it**: a step says how much faster a potion makes the fight, or why it goes without. Never, When Worth It or
   Always is your choice, and so is whether plans may brew more.
-- **Never Get**: list the upgrades no plan may buy.
+- **Don't Use This Method**: the × on a step makes the plan again without that way to play. **Never Get** lists the upgrades no plan may buy.
+- **Your order or the fastest**: Nova finds the quickest order for your goals, or keeps the one you drag them into.
 - **Future You**: drag along a plan's timeline to see your levels, your bank and what you'll be doing by then.
 - **Plans adapt**: they re-plan on level-ups, gear you come to own, unlocks, and when a step runs far off its estimate.
 - **Offline progress** (Nova): the plan keeps going while you're away, also with the game closed, Slayer tasks with a safe fight included; each plan says in green or red whether it can.
@@ -74,11 +75,10 @@ same `Nova` folder.
 
 ![Planning](images/plan.gif)
 
-![Works offline](images/23-offline-banner.png)
 
 ### Plan Library: save, pin, share
 - **Save** any plan with a name, as **more each time** (food, bars: every run gets that much more) or **totals** (a guide that stops at its goals).
-- **Quick Run**: pin plans to the top of the Plan page and the sidebar, one click to run or track.
+- **Pinned plans**: keep the ones you use most on top of Saved Plans, one click to run or track.
 - **Share codes**: copy a plan as one line of text. **Import Code** checks the route against your account (as written, with what you
   lack added in front, or not possible) and shows Nova's own route beside it, so you choose. Codes carry no character data.
 - **Included Plans** come with Nova: Overnight Shrimp, Gathering Basics, Early Agility 1 to 12.
@@ -92,12 +92,13 @@ Optional helpers, each with its own settings, off until you turn them on:
 - **Farming**: keeps your plots growing your own crops (per plot type or per plot) or by the focus you pick, composts and waters, and buys plots that pay
   for themselves. It never uproots bonus crops or crops it didn't plant. The **Grain Mill** can run itself too, down to the crops you want to keep.
 - **Ranching**: keeps your enclosures stocked by your focus, repaired and petted.
-- **Bank**: opens chests, nests and geodes, and buries bones for Prayer Points, as they arrive.
+- **Containers**: opens chests, nests and geodes, and buries bones for Prayer Points, as they arrive.
 - **Auto-Sell**: sells the game's junk items as they arrive, never anything on your keep list.
 - **Gold making**: the best ways to make gold over a long run (Net GP/H once running, every skill, all loot), and a run that
   makes the amount you ask for. Pick your own way and plans use it too.
-- **Prayer Points**: gathers a stockpile of Prayer Points the best way you can.
-- **Autopilot**: when no plan runs, works through your list (a skill to train, gold, account progress), and fills a plan's waits.
+- **Prayer Points**: gathers a stockpile of Prayer Points the best way you can, or the way you pick.
+- **Autopilot**: when no plan runs, works through your list (a skill to train, gold, account progress), and fills a plan's waits. The list says what
+  each task does now and what it does if you close the game.
 - **Pause All** stops every helper and the plan at once, and stays paused after a restart.
 
 ![Automation](images/04-automation.png)
@@ -126,6 +127,7 @@ Forward across the whole Compendium, and pins for what you keep coming back to.
 
 ### Ctrl+S: search everything, from anywhere
 Type part of any name. Results show your status beside each one: *you have 212*, *safe for you*, *open*, *not found yet*.
+It finds Nova's own pages and settings too, and goals: type *70 fishing* or *500 yew logs* and press Enter.
 
 ![Searching](images/search.gif)
 
@@ -147,14 +149,18 @@ Straight from the game too: Ctrl+S over any game screen, then follow the links t
 Every fight you can reach is simulated on a copy of your character to find where you're safe, the gear worth getting, and the best
 loadout for an enemy. Combat level goals plan the gear tiers a player works up through (melee metals, bows and arrows, staves, wands
 and runes) and wear each where that style trains fastest. **Fights** tries any piece on a fight at a glance, **Simulation** runs one
-fight set up your way, and **Upgrades** says what to put on now and what to get next, with a progression route for weapons, ammo,
+fight set up your way (the best loadout for XP, gold, kills, or **Efficient**, which counts the time to make its food, runes and Prayer Points again), and **Upgrades** says what to put on now and what to get next, with a progression route for weapons, ammo,
 spells, armour and jewellery. **Slayer** shows your task, every enemy your master can give with its XP and coins an hour, whether a reroll is worth
 it, and which enemy to block. Food, prayers, toolbelt and auto-eat are slots under your gear, each option simulated on the fight,
 and **What Makes It Safe** lists the single changes that would make an unsafe fight safe. **Dungeons** are simulated as whole runs, monster by monster, and plans can
 change gear between monsters where that's faster and just as safe. Still **the roughest part of Nova**: estimates can be off, and a new character's fights take a
 few minutes in the background. After that Nova only tests what's new. It's improving release by release.
 
+**Current Loadout** shows what a plan wears for the step it's on, and why.
+
 ![Combat](images/13-combat-fights.png)
+![Efficient: what a loadout uses up, counted](images/39-efficient.png)
+![Current Loadout: what a plan wears, and why](images/40-current-loadout.png)
 
 ### And also
 - **No Spoilers**: hides what you haven't come across yet on every page, search included, with Show It Anyway for one at a time.
@@ -259,7 +265,7 @@ A line without a translation yet shows in English.
 ## Reporting a problem
 Open an issue: [github.com/Xmitty/melvor2-nova/issues](https://github.com/Xmitty/melvor2-nova/issues) (**New issue → Bug report**),
 or use the Bugs tab on [Nexus](https://www.nexusmods.com/melvoridle2/mods/87).
-Press **Report A Bug** on Nova's Home page: it copies a report and opens the issue for you to paste it in. Add what you did and what you expected. The report holds Nova's and the
+Press **Report A Bug** on Nova's Home page: it shows a report, already copied, and how to send it. Add what you did and what you expected. The report holds Nova's and the
 game's versions, your Nova settings, the plan being run and Nova's recent activity, and nothing from your save beyond item and skill
 names. Ideas are welcome too.
 

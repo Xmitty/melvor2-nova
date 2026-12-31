@@ -3,6 +3,45 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.6.0 · 2026-12-31 · A New Look
+### New
+- **A new look for every page.** One line parts one thing from the next instead of boxes in boxes, each page leads with what matters most, and everything that opens another page has a small arrow. Home lists every page of Nova with where you are on it.
+- **Efficient: a loadout that counts its supplies.** A new choice beside XP, Gold and Kills on Combat, Simulation. It ranks loadouts by what is left of an hour after the time to make the food, Prayer Points, ammo, runes and potions again, each by your cheapest way. Every card says how much work an hour of it takes.
+- **Choose what counts.** Have a million Prayer Points or runes? Untick them under Count the Work For, and Efficient takes them as free and looks for the best mix of the rest. Your choice is kept per character.
+- **Current Loadout: what a plan wears, and why.** A button on Home and on the running plan, and a part of the sidebar. It shows a fight's gear, food, prayers and potions, or a skill's gear, beside the reason: the XP, the time to make the supplies, and what Nova passed on with what it would cost.
+- **Don't Use This Method.** The × on a plan step makes the plan again without that way to play. What the plan does without stands under its numbers, one click each to put back. It holds for that plan only, also while it runs.
+- **Search finds Nova too.** Ctrl+S finds any page, tab or setting beside the game's items and enemies, and a goal: type 70 fishing, or 500 yew logs, and press Enter.
+- **All plan settings in one window.** The Plan page keeps the three that matter most. All Settings has the rest, with a search, a Reset on each, and your Never Get list.
+### Improved
+- **Plans use the Prayer Points you have, even when they don't last the whole goal.** With enough for most of the kills, a plan used to price every point as if you had none, and fought without prayers. On our test save, 8,000 Dire Wolves take 30½ hours instead of 32.
+- **Plans count what a loadout uses up when they pick one.** Where the hardest-hitting loadout eats and shoots through hours of work, a plan now also looks for one that needs less. On our test save, Magic 99 went from 202 hours to 115. Plans that were already lean stay as they are.
+- **Efficient says why.** The mark beside a loadout's number compares it with the quickest one, supply by supply, by the supplies you count.
+- **Plans say why a fight doesn't use your Find Best loadout.** The step has a line for it: click it to see both side by side, with the fighting and the time to make the supplies your bank does not have. On our test save, Attack 72 to 75 takes 8 hours in the plan's loadout, and 12½ in the Find Best one once its supplies are made.
+- **Pick how Nova gets Prayer Points.** The Prayer Points page and Best Prayer Points show the Current Prayer Method: Nova's choice, or the way you pick. Autopilot and plans for Prayer Points use it.
+- **Autopilot is one list, in the order Nova works.** Your plan first, then your tasks, each with what it does now and what it does if you close the game. Click a task for its settings.
+- **Automation, Bank is now called Containers, and shows what you locked.** Containers and bones you locked in your bank are left alone, as before, and are now listed with an Unlock button, so a forgotten lock doesn't look like a broken helper.
+- **A plan says when one guild rank takes most of the time,** and which tasks it does for it, so you can decide if that rank can wait.
+- **A mastery task's step counts the task.** Burning Willow Logs for a guild task reads 600 / 1,000 of the task, the game's own count, instead of the ash it makes. Gold you sell meanwhile no longer counts for a Thieving task.
+- **Report A Bug shows you the report.** A window with the text to send, already copied, and the steps for sending it on GitHub, Discord or Nexus.
+- **Best Gold ranks by the gold you get.** Seeds and unused things that stay in your bank no longer raise a method's place. With them, its worth stands in brackets, and in grey on the bar.
+- **Skills, Loadout shows what your own gear would add,** on its tab and on the Suggest button, before you open either.
+- **A running plan says when the next level comes.** Home, Automation and the sidebar show it while a step trains several levels. More Details is now short rows: why, pace, up next and just done.
+### Fixed
+- **Order: Mine puts your first goal first.** Upgrades came before all your goals, also those that only helped a later one, so 10,000 Coal at the top of the list waited 7 hours for two Cooking upgrades. An upgrade now waits for the first goal it speeds up.
+- **Compost Bins no longer wait for coal you don't have.** Nova looked only at the first ingredient. With Carrots but too little Coal it kept picking Coalmpost, and the bins stayed empty. It now grows the next best compost you have everything for.
+- **Slayer guild ranks no longer send a plan to level 99.** The guild's tasks to deal damage on a Slayer task were planned only while your current task happened to fit, so a plan could jump by weeks from one re-plan to the next. They now count from the tasks each master gives. On our test save, Skilled Slayer went from 53 days to 4.
+- **Slayer plans no longer promise too much.** One loadout that did well on one enemy was taken to be as quick on every enemy a master gives. A hammer found for Stone Elementals sped up all of Galan's tasks, though it is slower on wolves. On our test save, Slayer 52 to 55 now says 5 hours, where it said 2½.
+- **Earning Slayer Coins starts with the task you have.** A plan could go straight to a master's next tasks, and then wait for a new one while you still had one.
+- **Skills, Loadout no longer puts one item in two slots.** Suggest could pick the same utility for both of a skill's slots and count its bonus twice, but the game lets you wear only one of each.
+- **Combat, Simulation finds every enemy.** The search only knew the areas you had open. Enemies of locked areas are listed too, marked Locked, unless No Spoilers is on.
+- **Skills, Loadout shows every effect in full.** Long names and effects were cut off at the edge of the row.
+- **Best Gold no longer counts what training brings in.** Dragon Spear showed 592,533 GP/H on our test save, most of it Craftman's Monocles and bird nests picked up while training for it. It now shows 75,672.
+- **Gold plans buy cheap materials.** While making gold, a plan gathered everything the shop sells, even sand at 5 GP a bucket. It now buys what your gold covers: Dragon Spear's training fell from 29 to 22 days.
+- **Hunting with bait picks the best trap too.** A step with bait always used the trap selected in the game, usually the basic one, so a plan could catch Thornback Lizards on Basic Nets for hours. It now weighs every trap, as steps without bait already did, and your own trap is selected again afterwards.
+- **A guild rank you passed counts as reached.** Nova knew only your current rank. A Veteran Angler saw a week of training for Skilled Angler in Best Gold before picking a priority fish, and the same went for anything else that asks for a lower rank than yours.
+- **What you did to open an area counts before you have the level.** Kraken's Domain, Crescent Lake and Moonscarred Crater ask for Slayer tasks or a sighting beside a level. With those done and the level missing, a plan did them again.
+- **Auto Eat you bought counts with no food picked.** With no food selected in Thieving or Agility, Nova took auto-eat to start at 25%, also with Auto Eat II or III. A plan could train Hitpoints first for a target that was safe already.
+
 ## 0.5.0 · 2026-12-30 · Account & Game Guides
 ### New
 - **Account & Game Guides: written guides for your account and every skill.** What to do on a new account, what is worth rushing and what can wait, goals for each stage, the order to open Astrology in, and a guide for each skill. They read your game: steps tick themselves, words show their card and open their page, and Plan starts a step. Pin any part and it becomes a note over the game.
