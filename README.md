@@ -33,8 +33,8 @@ same `Nova` folder.
 - It **reads** everything from your running game: items, rates, drop tables, requirements, your bank and levels. No wiki, no website,
   no game data from online (the only requests are a check for a newer Nova, which Settings turns off, and phone notifications
   through ntfy if you turn them on). That's also why it keeps working when the game updates, and tells you when an update breaks something.
-- It **never writes your save file**, and it doesn't patch or change any game file. The Saves page keeps copies in Nova's own folder, and restoring one goes
-  through the game's own import, as a new character.
+- It **never writes your save file**, and it doesn't patch or change any game file. The Saves page keeps copies in Nova's own folder, or one you pick, and
+  restoring one goes through the game's own import, as a new character.
 - When the full edition acts, it uses **the game's own actions**, the same buttons a player would press: start an action, buy, sell,
   equip. Nothing happens until you start a plan or turn a helper on, and **Pause All** stops everything.
 - Fights are tested on a **separate copy** of your character first, never on the real one.
@@ -81,7 +81,6 @@ same `Nova` folder.
 - **Pinned plans**: keep the ones you use most on top of Saved Plans, one click to run or track.
 - **Share codes**: copy a plan as one line of text. **Import Code** checks the route against your account (as written, with what you
   lack added in front, or not possible) and shows Nova's own route beside it, so you choose. Codes carry no character data.
-- **Included Plans** come with Nova: Overnight Shrimp, Gathering Basics, Early Agility 1 to 12.
 
 ![Plan Library](images/21-plan-library.png)
 
@@ -156,16 +155,20 @@ and **What Makes It Safe** lists the single changes that would make an unsafe fi
 change gear between monsters where that's faster and just as safe. Still **the roughest part of Nova**: estimates can be off, and a new character's fights take a
 few minutes in the background. After that Nova only tests what's new. It's improving release by release.
 
+**Loadout Library**: loadouts you name and keep. Start from what you wear, another loadout or your setup in Simulation, change a slot and see its
+numbers against what it was, compare two side by side or several in a table, and, in Nova, equip one to any of your loadouts in the game.
+
 **Current Loadout** shows what a plan wears for the step it's on, and why.
 
 ![Combat](images/13-combat-fights.png)
+![Loadout Library: loadouts you name and keep](images/41-loadout-library.png)
 ![Efficient: what a loadout uses up, counted](images/39-efficient.png)
 ![Current Loadout: what a plan wears, and why](images/40-current-loadout.png)
 
 ### And also
 - **No Spoilers**: hides what you haven't come across yet on every page, search included, with Show It Anyway for one at a time.
 - **Saves**: Nova keeps saves of your character (by hand, before a plan, before a long catch-up, on a timer, at milestones). See what changed since, compare two,
-  or restore one as a new character.
+  or restore one as a new character. Keep them in a folder of your choice, on another drive for instance, or in both places.
 - **Stealth Mode** (Settings › Visuals): hides everything Nova adds to the game's screen, for clean screenshots.
 - **Home**: your session at a glance, where your time went (the game's own statistics), and a picture of your progress to share.
 - **Shop, Quests, Pets**: every purchase and what its bonus does for you, and quests planned in full.

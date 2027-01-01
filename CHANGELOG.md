@@ -3,6 +3,31 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.6.1 · 2026-12-31 · The Loadout Library
+### New
+- **Loadout Library.** A new Combat tab for loadouts you name and keep. Start from what you wear, another loadout or your setup in Simulation, click a slot to change it, and see its numbers against what it was. Hold two side by side on any enemy, tick more for one table, and equip one to any of your loadouts in the game: Nova says first what you don't have.
+- **Keep your saves where you want.** Save Manager, Save Folder: pick a folder on another drive, or keep each save in both places. Copy, move or leave the saves you have. If the folder isn't there, Nova's own folder stands in, and what it kept is copied over once yours is back.
+### Improved
+- **Plans leave Astral Offerings on when they don't need the items.** Beastcrafting for XP or for tasks now gives you gifts along the way. The first of an item you've never found is still made normally, and it's off where the plan needs what you craft.
+- **Ctrl-click a Plan button to add its goal and stay where you are.** Pick several things in a row, then open the Plan page once. Each one is noted at the bottom of the window.
+- **Farming has "Best I have" for compost.** For each plot type, Nova uses the compost you own that its crop does best with, and moves up as you get better ones.
+- **The guide explains the whole damage formula.** Damage, Armour and Ward follows one hit from your level to the enemy's health bar, says what Power and Protection do, and lists how much of your hits each enemy resists.
+- **Mastery Guild ranks of combat skills are planned faster.** Planning Veteran Prayer took about a fifth less time in our test, for the same plan.
+- **The game no longer stutters as much when a plan starts.** With thousands of simulated fights, two of the longest pauses took about half a second and a quarter. One is gone, the other is down to a tenth.
+- **Upgrades in a plan: the line with the colours stands above the table,** not between its headings and its rows.
+### Fixed
+- **Plans no longer craft too much for "complete steps" guild tasks.** The game counts steps you skip as well; Nova left them out and gathered materials for extra crafts.
+- **Find Best tries special shields even when your best weapon takes both hands.** One that ignores a dragon's Burn was put with a two-handed weapon, which can't be fought, and so never counted. Now it goes with your best one-handed weapon.
+- **A fight where you hit nothing is no longer called Not Safe.** Simulation says No Kills and why: how few of your attacks land, and which pieces cost you accuracy (plate under a magic staff). What Makes It Safe lists each prayer once.
+- **The Ranching helper asks for feed and repair materials when your bank runs short.** Before, it only asked for the cost of land and enclosures. It keeps to your limit for how long earning may take, and an enclosure's line says when its feed runs low and why Nova isn't getting it.
+- **Earn the Cost Within is counted by the clock.** Farming and Ranching took crops for half their growing time and forgot purchases a recipe still needs, so a 30-minute errand could turn into hours. They also count what your bank already has.
+- **Prayers, spells and imbuements the game has no picture for no longer show a blank slot.**
+- **Disease Protection from plots and Sunflower says when it counts.** The guide reads When Watered and When Grown; it looked like something they always give.
+- **Sharp text at every size.** Dropdowns were blurry at any scale but 100%, and all of Nova's text was soft on small screens in a window or with the game's UI Scale changed.
+- **Plans no longer buy an upgrade for a recipe they hardly use.** A plan for 120 Grain could make 2,000 Mithril Bars for a Quality Hopper first.
+- **Plans no longer make traps that take longer than they save.** On a new test character with Hunting 70, 1,500 Swamp Snakeskins went from 37 hours to 33.
+- **Time Savers no longer says "Now, you have it all" for an upgrade you don't have the level for.** It names the level, and that nothing else is missing.
+
 ## 0.6.0 · 2026-12-31 · A New Look
 ### New
 - **A new look for every page.** One line parts one thing from the next instead of boxes in boxes, each page leads with what matters most, and everything that opens another page has a small arrow. Home lists every page of Nova with where you are on it.
