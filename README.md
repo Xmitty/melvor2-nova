@@ -117,7 +117,8 @@ Forward across the whole Compendium, and pins for what you keep coming back to.
 - They **read your game**: steps tick themselves, names open their page, and **Plan** starts a step. Pin any part as a note over the game.
 - **Write your own in the game**, with a preview as you type: from nothing, from one of Nova's, or from one a friend sent you. Export it for another player's Nova, or as plain Markdown for Discord or a website. [How to write one and send it in](guides/writing/README.md), with [community guides](guides/community/README.md) to copy. The file format is [open to other tools](guides/format/README.md). When a game update changes something a guide rests on, that part says so.
 - **Best Gold, Best Food, Best Prayer Points and Time Savers**: the best ways from your levels, gear and bank, with everything each one needs counted.
-- **Game Rules**: how the game works, read from the game.
+- **Game Rules**: how the game works, read from the game, with every food and everything that gives Prayer Points in a table each.
+- **Heists**: the stages each one takes, which your bonuses took off, and what the missing ones need, with a **Plan** button.
 
 ![A stage of the account guide](images/33-account-guide.png)
 ![A skill's guide, with your next steps](images/32-skill-guide.png)
@@ -177,7 +178,7 @@ numbers against what it was, compare two side by side or several in a table, and
 - **Bank**: sell, lock and move items, let plans sell above an amount you set, share layouts, and **Organize Bank and Tabs**: a tab
   for each kind of item, everything in order, previewed first. Beside the list: **Map** (your bank as tiles sized by worth), **Flow**
   (what came in and where it went), **Worth over time** with your plans marked, and **Plan needs**.
-- **Notifications** (Settings): popups in a screen corner you pick, watches on items and skill levels ("tell me at 1,000 Oak Logs"),
+- **Notifications** (the bell): what came in lately, popups in a screen corner you pick that can wait until you click them, watches on items and skill levels ("tell me at 1,000 Oak Logs"),
   one summary of what came in while you were away, a desktop widget that opens up, and phone notifications through ntfy (off unless
   you turn them on).
 - **Settings** (the gear): fifteen themes, seven of them living scenes (a black hole and galaxy, frosted glass, a lake at

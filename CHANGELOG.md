@@ -3,6 +3,44 @@
 The newest version first. Nova shows these on its Home page (Patch Notes). Each version is a `## version · date · title` heading,
 with `### ` groups (New, Improved, Fixed, Known issues) and `- ` lines under it; a line can start with `**Name** (tag):`.
 
+## 0.6.2 · 2027-01-01 · Heists and Shorter Plans
+### New
+- **Notifications have a page of their own.** A bell in the top bar shows how many came since you last looked. Recent keeps the last 100, and says why one was held back. Settings keeps a button to it.
+- **More to be told about.** Potions running low in a skill, and Mastery Guild tasks a quarter or halfway done. You pick how many free bank slots count as nearly full.
+- **Notifications can stay until you click them**, both Nova's popup and the Windows one. Nova's popup can be made smaller or bigger, from 75% to 250%.
+- **Heists have a page of their own.** It shows the stages a heist takes, which ones your bonuses took off and which a bonus can still take off. Each bonus says what it needs, how far you are, and the time and XP/H with it, with a Plan button. Plans get a bonus first when it pays. Loot is split into what each success rolls and what finishing it does.
+- **Thieving is sorted by type.** Pick it on the Skills page and NPCs, Stalls, Locked Chests and Heists sit under it. Thieving itself still lists everything.
+- **Everything that gives Prayer Points in one table.** The Prayers page in Game Rules lists every bone, ash and blessed log with its points, how many you have and what they're worth. Best Prayer Points links to it, and searching "prayer", "bury" or "burn" finds the items with their points.
+- **A Food page in Game Rules.** Every food with what it heals, its buff, the slot that buff counts in and how many you have. Best Food links to it.
+### Improved
+- **Shorter plans.** Nova now looks twice: for the fastest plan, and then for one that also picks up lasting upgrades. Fastest takes the shorter of the two. Account Progress takes the one worth most, and measures its extra time from the real fastest plan. On one new account, Farming 50 takes 10 days 6 hours instead of 13 days 20, and Defence 20 takes 1 hour 52 minutes instead of 4 hours 3. Planning takes longer for it, about two to three times as much work on most goals. Quick planning effort still looks once.
+- **Small upgrades get their turn.** With hundreds of upgrades to weigh, a cheap one that pays for itself in minutes could be left out by bigger ones. A few cheap ones are now always tried.
+- **Tables are easier to read.** In Game Rules, a cell with several items lines them up in even columns, and bonuses, costs and needs get a line each. Each piece of a set opens its own page.
+- **Game Rules is easier to look through.** The combat pages are sorted under five topics that fold open, as the skills are.
+- **Value tasks use the Sacrificial Anvil.** Guild tasks that ask for items of a certain value are now planned on the Anvil when it's quicker, and it never was before. On one saved account, Veteran Smith takes 8 days 7 hours instead of 9 days 4.
+- **The Masteries search looks everywhere.** It finds tasks by their words or by the items they use, in every guild at once. The guild list shows how many each has, and the rest dim.
+- **Some combat goals plan much quicker.** Nova no longer works out gear that takes far longer to get than the whole plan. On one new account, Ranged 20 is planned in 28 seconds instead of 78, with the same plan.
+- **Time Savers lists every upgrade.** Ones that don't make your best action any faster were left out without a word. They are behind Show All now, and a search finds them, with the reason and no time claimed.
+### Fixed
+- **Account Progress keeps to its limit.** The last step of planning could add a purchase the search had turned down, and make a plan days longer than you allow.
+- **Plans make the food a fight eats.** A fight planned with a bonus food, such as a sushi, now gets that food cooked for all of it, and its cooking time counts. Before, the plan cooked whatever heals cheapest, so some combat plans looked shorter than they were. A bonus that takes longer to cook than it saves is left out.
+- **No spare of every food you eat.** With a bonus that sometimes keeps food, each plan made one or two more of everything it ate from your bank, with the fishing, baking and buying that takes, and again at each new plan (#65).
+- **Changing food no longer simulates your fights again.** When a plan goes from one food to the next, your results stay, unless the new food heals less.
+- **Slayer tasks no longer simulate your fights again.** From Journeyman Slayer on, starting or leaving your task's monster counted as a change of gear, because of the guild's bonus against tasks. Star bonuses for one stance did the same when a plan changed stance.
+- **A plan uses up its supplies before making more.** With throwing hammers, arrows, runes or potions, a new plan could stop the fight every ten minutes to make the few it was short of. It now fights on with what you have, and makes more when that runs low (#65).
+- **Smithing on a new character is planned right.** From level 1, plans went for the Sacrificial Anvil first: hours of Farming, Hunting and Astrology, and a step that couldn't run. They now count that time and wait for the right level.
+- **New characters reach Astrology sooner.** Some constellations ask for one of two levels, such as Woodcutting 8 or Farming 6. Plans took the one with less XP, which meant hours of potatoes; now they take the quickest. On one new account, Astrology 20 takes 1 hour 5 minutes instead of 2 hours 19.
+- **A new character's first safe fight comes sooner.** When no fight for the goal was safe yet, a plan could go straight for the strongest weapon, weeks away. It now compares the quicker ways, such as better food.
+- **Bank slots no longer cost a new character days.** A plan short of bank room could go for the 50 slots that ask for 10 runs of Hobgolbin Camp. It now counts those runs, and buys cheaper slots once the bank is about to fill. On one new account, 10 Herblore Potions (2B) take 6 days 7 hours instead of 7 days 12.
+- **Feathers no longer send a new character after a guild rank.** With Quick planning effort, a plan that needed a few feathers for arrows could spend days on the Skilled Hunter rank for a bird trap. It now hunts chickens.
+- **No pasture for a handful of rope.** When choosing how to get an item, Nova now counts what its ingredients need first: land and sheep behind wool, or a guild rank behind a net from the shop. Plans for a new character are often shorter for it. On one new account, 10 Snake Fangs take 6 hours 24 minutes instead of 10 hours 47, and 10 Basic Wizard Robes 6 hours 49 minutes instead of 9 hours 14.
+- **Slayer guild tasks use the style they ask for.** "Deal damage while using Magic" was read as enemies that use Magic, so a plan could fight in melee and the task never moved. Plans now fight in that style, also on the Slayer task you already have.
+- **The plan sidebar stays in the window.** A step that needs several pieces of gear, such as the warm clothes in Cold Plunge, could push its buttons off the screen.
+- **Your last copy stays.** When a plan added bank slots at the end, it could sell the last copy of a piece of gear to pay for them. It now keeps one, as every other sale does.
+- **Spare Prayer Points are used more steadily.** With Prayer on With Spare Points, a fight could go without because one simulation came out a little slower by chance. When your points are kept for later fights in the plan, the step now says so (#66).
+- **The notification chime can be heard.** It played through the game's sound, which the game mutes while you're in another window, so most players never heard it. On Windows it now plays by itself, even with the game muted.
+- **Watches count what you have equipped.** Putting arrows on could set off "running low".
+
 ## 0.6.1 · 2026-12-31 · The Loadout Library
 ### New
 - **Loadout Library.** A new Combat tab for loadouts you name and keep. Start from what you wear, another loadout or your setup in Simulation, click a slot to change it, and see its numbers against what it was. Hold two side by side on any enemy, tick more for one table, and equip one to any of your loadouts in the game: Nova says first what you don't have.
